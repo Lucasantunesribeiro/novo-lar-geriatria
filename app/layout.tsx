@@ -5,6 +5,7 @@ import { WebSiteSchema, OrganizationSchema } from '@/components/seo/JsonLd'
 import CookieBannerWrapper from '@/components/ui/CookieBannerWrapper'
 import TelefoneNoComputador from '@/components/ui/TelefoneNoComputador'
 import { Suspense } from 'react'
+import Script from 'next/script'
 import { SITE_URL } from '@/lib/seo/metadata'
 import GoogleAnalytics from '@/components/analytics/GoogleAnalytics'
 
@@ -83,41 +84,17 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" className={inter.variable}>
       <head>
-        {/*
-          GTM adiado. O dataLayer nasce aqui, no começo da página, então os
-          eventos de lib/gtm.ts e da página /obrigado entram na fila mesmo
-          antes de o GTM chegar, e ele processa a fila quando carrega.
-          O GTM em si (com GA4 e a conversão do Ads 11302052015, que moram
-          dentro do contêiner) só carrega:
-          - no primeiro toque, tecla ou rolagem; ou
-          - 3,5 s depois do início da visita, mas nunca antes do evento load
-            (em rede lenta ele não disputa banda com a própria página); ou
-          - na hora, em /obrigado, onde a conversão não pode esperar.
-          Custo: quem sai em menos de 3,5 s sem tocar, rolar nem digitar
-          não chega ao GA4 nem ao Ads.
-          É <script> comum, e não next/script, para rodar já na leitura do
-          HTML: o next/script só roda depois do JavaScript do Next.
-        */}
-        {/* eslint-disable-next-line @next/next/next-script-for-ga -- o adiamento acima é o que a regra pede */}
-        <script
-          id="gtm-adiado"
+        <Script
+          id="gtm-script"
+          strategy="afterInteractive"
           dangerouslySetInnerHTML={{
-            __html: `(function(w,d,id){
-w.dataLayer=w.dataLayer||[];
-var feito=false,gatilhos=['pointerdown','keydown','scroll','touchstart'];
-function carregar(){
-if(feito)return;feito=true;
-for(var i=0;i<gatilhos.length;i++)w.removeEventListener(gatilhos[i],carregar,true);
-w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
-var s=d.createElement('script');s.async=true;
-s.src='https://www.googletagmanager.com/gtm.js?id='+id;
-d.head.appendChild(s);
-}
-if(location.pathname.indexOf('/obrigado')===0){carregar();return;}
-for(var i=0;i<gatilhos.length;i++)w.addEventListener(gatilhos[i],carregar,{passive:true,capture:true});
-function esperar(){setTimeout(carregar,Math.max(0,3500-(w.performance?w.performance.now():0)));}
-if(d.readyState==='complete')esperar();else w.addEventListener('load',esperar);
-})(window,document,${JSON.stringify(process.env.NEXT_PUBLIC_GTM_ID || 'GTM-PKQPWT23')});`,
+            __html: `
+              (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+              new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+              j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+              'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+              })(window,document,'script','dataLayer','${process.env.NEXT_PUBLIC_GTM_ID || 'GTM-PKQPWT23'}');
+            `,
           }}
         />
         <WebSiteSchema />

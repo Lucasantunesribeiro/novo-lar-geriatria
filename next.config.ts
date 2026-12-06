@@ -42,6 +42,9 @@ const withBundleAnalyzer = bundleAnalyzer({
 });
 
 const nextConfig: NextConfig = {
+  // Sem o cabecalho "X-Powered-By: Next.js": nao serve ao visitante e
+  // conta a quem varre o site qual tecnologia esta por tras.
+  poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],
     deviceSizes: [640, 750, 828, 1080, 1200],

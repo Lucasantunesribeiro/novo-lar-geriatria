@@ -58,7 +58,6 @@ export default async function CanoasPage() {
 
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#2C3E6B] via-[#1d3364] to-[#2E7B7F] py-14 text-white">
-        <div className="absolute inset-0 bg-[url('/patterns/grid.svg')] opacity-5" />
         <div className="container relative z-10 mx-auto px-4">
           <div className="mx-auto max-w-4xl">
             <p className="text-sm font-semibold uppercase tracking-wider text-white/80">

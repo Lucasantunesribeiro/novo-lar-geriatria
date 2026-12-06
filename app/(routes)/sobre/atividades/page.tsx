@@ -223,7 +223,6 @@ function LegacyAtividadesPage({
           sizes="100vw"
         />
         <div className="absolute inset-0 bg-gradient-to-br from-[#2C3E6B]/95 via-[#1d3364]/90 to-[#2E7B7F]/85" />
-        <div className="absolute inset-0 bg-[url('/patterns/grid.svg')] opacity-5" />
         <div className="container relative z-10 mx-auto px-4">
           <div className="mx-auto max-w-5xl">
             <p className="text-sm font-medium uppercase tracking-wider text-white/80">

@@ -336,6 +336,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                   <div className="h-[350px] w-full">
                     <iframe 
                       title="Localização Novo Lar Geriatria"
+                      loading="lazy"
                       src="https://maps.google.com/maps?width=100%25&height=600&hl=pt-BR&q=Novo%20Lar%20Geriatria%20Porto%20Alegre&t=&z=15&ie=UTF8&iwloc=B&output=embed"
                       width="100%" 
                       height="100%" 

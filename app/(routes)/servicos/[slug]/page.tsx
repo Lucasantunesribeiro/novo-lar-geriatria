@@ -277,23 +277,25 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                 ))}
               </div>
 
-              {/* Diferenciais do serviço */}
-              <div className="mt-12">
-                <h3 className="mb-6 text-2xl font-bold text-[#2C3E6B]">
-                  Diferenciais do Programa
-                </h3>
-                <div className="grid gap-4 sm:grid-cols-2">
-                  {service.highlights.map((highlight, index) => (
-                    <div
-                      key={index}
-                      className="flex items-start gap-3 rounded-lg border border-gray-200 bg-white p-4 shadow-sm transition hover:border-[#2E7B7F]/40 hover:shadow-md"
-                    >
-                      <CheckCircle2 className="mt-0.5 h-5 w-5 flex-shrink-0 text-[#2E7B7F]" />
-                      <p className="text-sm text-gray-700">{highlight}</p>
-                    </div>
-                  ))}
+              {/* Diferenciais do serviço: some quando o serviço não tem nenhum */}
+              {service.highlights.length > 0 && (
+                <div className="mt-12">
+                  <h3 className="mb-6 text-2xl font-bold text-[#2C3E6B]">
+                    Diferenciais do Programa
+                  </h3>
+                  <div className="grid gap-4 sm:grid-cols-2">
+                    {service.highlights.map((highlight, index) => (
+                      <div
+                        key={index}
+                        className="flex items-start gap-3 rounded-lg border border-gray-200 bg-white p-4 shadow-sm transition hover:border-[#2E7B7F]/40 hover:shadow-md"
+                      >
+                        <CheckCircle2 className="mt-0.5 h-5 w-5 flex-shrink-0 text-[#2E7B7F]" />
+                        <p className="text-sm text-gray-700">{highlight}</p>
+                      </div>
+                    ))}
+                  </div>
                 </div>
-              </div>
+              )}
 
               {/* Galeria de imagens */}
               {service.gallery.length > 1 && (

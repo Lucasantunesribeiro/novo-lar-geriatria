@@ -9,6 +9,29 @@
   command = "npm run build"
 
 # ------------------------------------------------------------------
+# www vai para o domínio principal num salto só
+# ------------------------------------------------------------------
+# Hoje http://www.geriatrianovolar.com.br faz dois saltos até a página
+# (conferido em 06/12): primeiro para https://www e depois para o domínio
+# sem www. Cada salto custa uma ida e volta na rede do celular e o Google
+# prefere um 301 direto. Estas regras mandam qualquer endereço com www,
+# em http ou https, direto para https://geriatrianovolar.com.br, mantendo
+# o caminho. force = true faz a regra valer mesmo quando o caminho existe.
+# Só dá para provar depois do deploy (curl -I nos dois endereços).
+
+[[redirects]]
+  from = "http://www.geriatrianovolar.com.br/*"
+  to = "https://geriatrianovolar.com.br/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.geriatrianovolar.com.br/*"
+  to = "https://geriatrianovolar.com.br/:splat"
+  status = 301
+  force = true
+
+# ------------------------------------------------------------------
 # 404 forçado para caminhos de robô
 # ------------------------------------------------------------------
 # Robôs procuram WordPress, PHP e arquivos de segredo em qualquer site. Sem

@@ -486,7 +486,7 @@ const pages = [
         _type: 'seoHeroSection', _key: 'hero',
         eyebrow: 'Bairro Moinhos de Vento · Porto Alegre, RS',
         heading: 'Casa de Repouso no Moinhos de Vento',
-        description: 'A Novo Lar Geriatria está presente no bairro Moinhos de Vento com duas unidades de hospedagem assistida — em localização privilegiada, próximas ao Hospital Moinhos de Vento e à infraestrutura de saúde da zona norte de Porto Alegre.',
+        description: 'A Novo Lar Geriatria está presente no bairro Moinhos de Vento com duas unidades de hospedagem assistida — em localização privilegiada, próximas ao Hospital Moinhos de Vento e à infraestrutura de saúde da região.',
         trustBadges: [
           { _key: 'b1', value: '2', label: 'unidades no bairro' },
           { _key: 'b2', value: '24h', label: 'equipe presente' },

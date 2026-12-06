@@ -162,7 +162,7 @@ export default async function PortoAlegreePage() {
                 3 unidades em Porto Alegre
               </h2>
               <p className="mx-auto mt-3 max-w-xl text-base text-gray-600">
-                Presentes em dois bairros tradicionais da zona norte de Porto Alegre, próximos a hospitais
+                Presentes em dois bairros tradicionais de Porto Alegre, Moinhos de Vento e Passo d'Areia, próximos a hospitais
                 e serviços de saúde de referência.
               </p>
             </div>

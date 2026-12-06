@@ -1141,7 +1141,7 @@ const pages: any[] = [
     _id: 'seo-page-ilpi-em-poa',
     _type: 'page', title: 'ILPI em Porto Alegre — Guia', path: '/ilpi-em-porto-alegre', published: true,
     seo: {
-      title: 'ILPI em Porto Alegre — Guia Completo 2025 | Novo Lar Geriatria',
+      title: 'ILPI em Porto Alegre — Guia Completo | Novo Lar Geriatria',
       description: 'Guia completo sobre ILPIs em Porto Alegre: o que são, regulamentação, como avaliar e por que a Novo Lar é referência na cidade há 30 anos.',
     },
     sections: [

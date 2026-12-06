@@ -771,7 +771,7 @@ const EQUIPE = [
     descricao:
       'Nossa equipe multidisciplinar trabalha de forma integrada para garantir o melhor cuidado',
     cartoes: [
-      {_key: k(), titulo: 'Médicos Geriátras', descricao: 'Acompanhamento especializado'},
+      {_key: k(), titulo: 'Médicos Geriatras', descricao: 'Acompanhamento especializado'},
       {_key: k(), titulo: 'Enfermagem 24h', descricao: 'Cuidado contínuo e atencioso'},
       {_key: k(), titulo: 'Fisioterapeutas', descricao: 'Reabilitação e mobilidade'},
       {_key: k(), titulo: 'Nutricionistas', descricao: 'Alimentação balanceada'},

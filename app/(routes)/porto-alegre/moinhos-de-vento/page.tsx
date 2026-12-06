@@ -81,7 +81,7 @@ export default async function MoinhosDeVentoPage() {
             <p className="mt-4 max-w-2xl text-lg text-white/85 leading-relaxed">
               A Novo Lar Geriatria está presente no bairro Moinhos de Vento com duas unidades de
               hospedagem assistida — em localização privilegiada, próximas ao Hospital Moinhos de
-              Vento e à infraestrutura de saúde da zona norte de Porto Alegre.
+              Vento e à infraestrutura de saúde da região.
             </p>
             <div className="mt-6 h-px w-24 bg-[#D4A853]" />
             <nav aria-label="Breadcrumb" className="mt-4">

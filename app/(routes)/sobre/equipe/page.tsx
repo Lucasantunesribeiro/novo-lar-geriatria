@@ -31,7 +31,7 @@ const TEAM_IMAGES = [
 ]
 
 const SPECIALISTS = [
-  { icon: Stethoscope, title: 'Médicos Geriátras', desc: 'Acompanhamento especializado' },
+  { icon: Stethoscope, title: 'Médicos Geriatras', desc: 'Acompanhamento especializado' },
   { icon: Heart, title: 'Enfermagem 24h', desc: 'Cuidado contínuo e atencioso' },
   { icon: Activity, title: 'Fisioterapeutas', desc: 'Reabilitação e mobilidade' },
   { icon: Apple, title: 'Nutricionistas', desc: 'Alimentação balanceada' },

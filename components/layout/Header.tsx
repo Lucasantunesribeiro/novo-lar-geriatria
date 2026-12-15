@@ -7,6 +7,7 @@ import Image from 'next/image'
 import { Phone, MessageCircle, Menu, X, Clock, ChevronDown } from 'lucide-react'
 import * as Dialog from '@radix-ui/react-dialog'
 import { COMPANY_CONTACT, UNITS } from '@/lib/site-data'
+import { registrarContato } from '@/lib/rastreio'
 import {
   cx,
   classeTexto,
@@ -140,22 +141,14 @@ export default function Header({
     setMobileMenuOpen(false)
   }, [pathname])
 
-  const handlePhoneClick = () => {
-    if (typeof window !== 'undefined' && (window as any).dataLayer) {
-      ;(window as any).dataLayer.push({
-        event: 'click_tel',
-        button_location: 'header',
-      })
-    }
+  // Página e unidade vão junto (lib/rastreio.ts); o número discado ajuda a
+  // saber a casa quando a página não é de unidade.
+  const handlePhoneClick = (evento: React.MouseEvent<HTMLAnchorElement>) => {
+    registrarContato('click_tel', 'header', evento.currentTarget.getAttribute('href') || undefined)
   }
 
   const handleWhatsAppClick = () => {
-    if (typeof window !== 'undefined' && (window as any).dataLayer) {
-      ;(window as any).dataLayer.push({
-        event: 'click_whatsapp',
-        button_location: 'header',
-      })
-    }
+    registrarContato('click_whatsapp', 'header')
   }
 
   const styleTopo = estiloDeTexto(estiloTopo)
@@ -254,6 +247,7 @@ export default function Header({
                     key={idx}
                     href={phone.href}
                     onClick={handlePhoneClick}
+                    data-rastreio="proprio"
                     className={cx('inline-flex items-center gap-2 whitespace-nowrap text-sm transition hover:text-[#D4A853]', classeTexto(estiloTopo))}
                     style={styleTopo}
                   >
@@ -372,6 +366,7 @@ export default function Header({
                   key={idx}
                   href={phone.href}
                   onClick={handlePhoneClick}
+                    data-rastreio="proprio"
                   className={cx('inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-[#D4A853] px-4 py-2 text-sm font-semibold text-[#2C3E6B] transition hover:bg-[#D4A853]/10 xl:hidden', classeTexto(estiloBotoes))}
                   style={styleBotoes}
                 >
@@ -399,6 +394,7 @@ export default function Header({
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={handleWhatsAppClick}
+                data-rastreio="proprio"
                 className={cx('inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#00A63E] px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-[#00A63E]/40 transition hover:bg-[#008f32]', classeTexto(estiloBotoes))}
                 style={styleBotoes}
               >

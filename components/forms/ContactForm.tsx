@@ -6,6 +6,7 @@ import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
 import { Loader2 } from 'lucide-react'
 import { useRouter } from 'next/navigation'
+import { origemDoLead } from '@/lib/origem-lead'
 import Link from 'next/link'
 
 // Função para aplicar máscara de telefone
@@ -73,7 +74,8 @@ export default function ContactForm({ units, defaultUnit }: ContactFormProps) {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(data),
+        // utm_term, gclid e página de entrada vão junto (lib/origem-lead.ts).
+        body: JSON.stringify({ ...data, origem: origemDoLead() }),
       })
 
       if (!response.ok) {

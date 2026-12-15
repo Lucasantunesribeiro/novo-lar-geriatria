@@ -15,6 +15,23 @@ const contactSchema = z.object({
   message: z.string().optional(),
   // Honeypot field - deve estar vazio
   website: z.string().max(0, 'Campo inválido').optional().default(''),
+  // De onde veio o lead (lib/origem-lead.ts). Tudo opcional: visita direta
+  // não tem utm nem gclid, e um valor estranho aqui não pode derrubar o envio.
+  origem: z
+    .object({
+      utm_source: z.string().max(200).optional(),
+      utm_medium: z.string().max(200).optional(),
+      utm_campaign: z.string().max(200).optional(),
+      utm_term: z.string().max(200).optional(),
+      utm_content: z.string().max(200).optional(),
+      gclid: z.string().max(200).optional(),
+      gbraid: z.string().max(200).optional(),
+      wbraid: z.string().max(200).optional(),
+      pagina_entrada: z.string().max(200).optional(),
+      pagina_formulario: z.string().max(200).optional(),
+    })
+    .optional()
+    .catch(undefined),
 }).refine((data) => data.unit || data.service, {
   message: 'Informe a unidade ou serviço de interesse',
   path: ['unit'],
@@ -81,6 +98,7 @@ export async function POST(request: NextRequest) {
         service: validatedData.service || null,
         message: validatedData.message || null,
         source,
+        origem: validatedData.origem || null,
         createdAt: now,
       })
     } catch (err) {
@@ -132,6 +150,12 @@ export async function POST(request: NextRequest) {
                 ${validatedData.service ? linha('Serviço', validatedData.service, false) : ''}
                 ${validatedData.message ? linha('Mensagem', validatedData.message, true) : ''}
                 ${linha('Data', new Date(now).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' }), false)}
+                ${validatedData.origem?.pagina_formulario ? linha('Página do formulário', validatedData.origem.pagina_formulario, true) : ''}
+                ${validatedData.origem?.pagina_entrada ? linha('Página de entrada', validatedData.origem.pagina_entrada, false) : ''}
+                ${validatedData.origem?.utm_term ? linha('Palavra-chave do anúncio (utm_term)', validatedData.origem.utm_term, true) : ''}
+                ${validatedData.origem?.utm_campaign ? linha('Campanha (utm_campaign)', validatedData.origem.utm_campaign, false) : ''}
+                ${validatedData.origem?.utm_source || validatedData.origem?.utm_medium ? linha('Origem / mídia', `${validatedData.origem?.utm_source || '-'} / ${validatedData.origem?.utm_medium || '-'}`, true) : ''}
+                ${validatedData.origem?.gclid ? linha('gclid (clique do Google Ads)', validatedData.origem.gclid, false) : ''}
               </table>
             </div>
           `,

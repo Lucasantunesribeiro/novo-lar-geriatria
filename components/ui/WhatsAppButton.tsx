@@ -1,6 +1,7 @@
 'use client'
 
 import { MessageCircle } from 'lucide-react'
+import { registrarContato } from '@/lib/rastreio'
 
 interface WhatsAppButtonProps {
   phoneNumber: string
@@ -20,14 +21,7 @@ export default function WhatsAppButton({
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`
 
   const handleClick = () => {
-    // Analytics event
-    if (typeof window !== 'undefined' && (window as any).dataLayer) {
-      (window as any).dataLayer.push({
-        event: 'click_whatsapp',
-        button_location: 'floating',
-        phone_number: phoneNumber,
-      })
-    }
+    registrarContato('click_whatsapp', 'floating')
   }
 
   return (
@@ -43,6 +37,7 @@ export default function WhatsAppButton({
         target="_blank"
         rel="noopener noreferrer"
         onClick={handleClick}
+        data-rastreio="proprio"
         aria-label={ariaLabel}
         className="relative flex h-16 w-16 items-center justify-center rounded-full bg-[#10B981] text-white shadow-2xl transition-all duration-300 hover:scale-110 hover:bg-[#059669] focus:outline-none focus:ring-4 focus:ring-[#10B981]/50 lg:h-[72px] lg:w-[72px]"
         style={{

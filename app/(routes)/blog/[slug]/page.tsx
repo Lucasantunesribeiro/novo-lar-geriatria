@@ -27,6 +27,7 @@ type CmsBlogPost = {
   excerpt: string
   category?: string
   publishedAt?: string
+  _updatedAt?: string
   readTime?: string
   content?: any[]
   coverImage?: { url?: string; alt?: string }
@@ -40,6 +41,8 @@ type NormalizedBlogPost = {
   category: string
   excerpt: string
   date: string
+  /** Última edição no Sanity; posts estáticos não têm, e o schema repete a publicação. */
+  updatedAt?: string
   author: string
   readTime: string
   image: { src: string; alt: string }
@@ -75,6 +78,7 @@ function normalizeBlogPost(post: CmsBlogPost | BlogPost | null | undefined): Nor
       category: getBlogCategoryLabel(post.category),
       excerpt: post.excerpt,
       date: post.publishedAt || new Date().toISOString(),
+      updatedAt: post._updatedAt,
       author: post.author?.name || 'Equipe Novo Lar',
       readTime: post.readTime || '5 min',
       image: {
@@ -171,6 +175,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         url={`${baseUrl}/blog/${currentPost.slug}`}
         imageUrl={currentPost.image.src || baseUrl + '/Novo-Lar-Logo-7.png'}
         datePublished={currentPost.date}
+        dateModified={currentPost.updatedAt}
         author={currentPost.author}
       />
       <BreadcrumbSchema

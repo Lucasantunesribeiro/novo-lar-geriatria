@@ -1,5 +1,7 @@
 import { type Thing, type WithContext } from 'schema-dts'
 import { SITE_URL, toAbsoluteUrl } from '@/lib/seo/metadata'
+import { UNITS, getUnitPath } from '@/lib/site-data'
+import { toInternationalPhone } from '@/components/seo/LocalBusinessSchema'
 
 interface JsonLdProps<T extends Thing> {
   data: WithContext<T>
@@ -136,6 +138,24 @@ export function OrganizationSchema({
     url,
     logo,
     description,
+    // "Empresa gaúcha fundada em 1994" (components/about/AboutHistorySection.tsx).
+    foundingDate: '1994',
+    // As 3 unidades, de lib/site-data.ts (fonte estática: não depende do Sanity).
+    subOrganization: UNITS.map((unit) => ({
+      '@type': 'NursingHome',
+      // Mesmo endereço e @id que o LocalBusinessSchema da página da unidade.
+      '@id': `${SITE_URL}${getUnitPath(unit.slug)}#unidade`,
+      name: `Novo Lar Geriatria - ${unit.title}`,
+      url: `${SITE_URL}${getUnitPath(unit.slug)}`,
+      telephone: toInternationalPhone(unit.phoneDisplay) || unit.phoneDisplay,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: unit.address.split(' - ')[0],
+        addressLocality: 'Porto Alegre',
+        addressRegion: 'RS',
+        addressCountry: 'BR',
+      },
+    })),
     ...(contactPhone && {
       contactPoint: {
         '@type': 'ContactPoint',
@@ -288,6 +308,7 @@ export function ArticleSchema({
   url,
   imageUrl,
   datePublished,
+  dateModified,
   author,
 }: {
   title: string
@@ -295,6 +316,8 @@ export function ArticleSchema({
   url: string
   imageUrl?: string
   datePublished: string
+  /** Sem data de atualização no conteúdo, repete a de publicação. */
+  dateModified?: string
   author: string
 }) {
   const baseUrl = SITE_URL
@@ -305,6 +328,7 @@ export function ArticleSchema({
     description,
     url,
     datePublished,
+    dateModified: dateModified || datePublished,
     author: {
       '@type': 'Person',
       name: author,

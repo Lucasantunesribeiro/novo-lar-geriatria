@@ -116,6 +116,7 @@ export function SeoHero({ data }: { data: SeoHeroData }) {
           fill
           className="object-cover object-center lg:object-right"
           priority
+          sizes="100vw"
         />
         {/* Overlay para legibilidade no mobile/tablet */}
         <div className="absolute inset-0 bg-white/90 lg:bg-transparent" />

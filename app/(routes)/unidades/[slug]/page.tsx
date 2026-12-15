@@ -12,7 +12,7 @@ import LocalBusinessSchema from '@/components/seo/LocalBusinessSchema'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import FooterWrapper from '@/components/layout/FooterWrapper'
 import UnitHeroFigma from '@/components/unidades/UnitHeroFigma'
-import { withCanonicalPath } from '@/lib/seo/metadata'
+import { SITE_URL, withCanonicalPath } from '@/lib/seo/metadata'
 
 interface PageProps {
   params: Promise<{ slug: string }>
@@ -80,7 +80,9 @@ export default async function UnitPage({ params }: PageProps) {
   }
 
   // Prepare URL for schema
-  const unitUrl = `${process.env.NEXT_PUBLIC_SITE_URL || ''}${getUnitPath(slug)}`
+  // SITE_URL (e não a variável de ambiente crua): sem a variável o endereço
+  // saía relativo e o @id da unidade não casava com o do Organization.
+  const unitUrl = `${SITE_URL}${getUnitPath(slug)}`
 
   const contactCard = (
     <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-lg">

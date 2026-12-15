@@ -5,6 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "lastmod": "node scripts/gerar-lastmod.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
     "postbuild": "node scripts/copiar-404.mjs",
     "start": "next start",
     "lint": "eslint",

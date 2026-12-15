@@ -59,3 +59,26 @@ https://www.geriatrianovolar.com.br/home                https://geriatrianovolar
 /novo-lar-barao/                                         /unidade-barao-sto-angelo                       301
 /novo-lar-luciana/                                       /unidade-luciana-de-abreu                       301
 /novo-lar-brigadeiro/                                    /unidade-novo-lar-geriatria                     301
+
+# Endereços com final -0, -1, -2... (relatório "Não encontrado (404)" do
+# Search Console, consultado em 15/12/2026). Origem: entre 29/08 e 07/10/2026
+# os menus usavam key={`${href}-${i}`}; o texto "/sobre-0" ia parar no payload
+# RSC da página e o Google o leu como link (commit b85c0a3 criou, 150c3be
+# tirou). O Google ainda volta a esses endereços; o 301 manda cada um para a
+# página verdadeira em vez de mostrar erro.
+/sobre-0                                                 /sobre                                          301
+/sobre/a-novo-lar-0                                      /sobre                                          301
+/sobre/atividades-2                                      /sobre/atividades                               301
+/sobre/localizacao-3                                     /sobre/localizacao                              301
+/sobre/equipe-1                                          /sobre/equipe                                   301
+/depoimentos-4                                           /depoimentos                                    301
+/perguntas-frequentes-2                                  /perguntas-frequentes                           301
+/ilpi-em-porto-alegre-0                                  /ilpi-em-porto-alegre                           301
+/cuidados-alzheimer-1                                    /cuidados-alzheimer                             301
+/comparativos/ilpi-ou-home-care-3                        /comparativos/ilpi-ou-home-care                 301
+/unidade-novo-lar-geriatria-2                            /unidade-novo-lar-geriatria                     301
+/unidade-luciana-de-abreu-0                              /unidade-luciana-de-abreu                       301
+/unidade-barao-sto-angelo-1                              /unidade-barao-sto-angelo                       301
+
+# Pedido da auditoria do Jhoni (item de 404): endereço antigo de hospedagem.
+/hospedagem-assistida-em-porto-alegre                    /servicos/hospedagem-assistida-24h              301

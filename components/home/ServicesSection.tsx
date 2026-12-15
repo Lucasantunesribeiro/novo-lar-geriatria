@@ -214,6 +214,7 @@ export default function ServicesSection({
                   src={service.image}
                   alt={service.imageAlt}
                   fill
+                  sizes="(min-width: 1024px) 532px, 100vw"
                   className="object-cover object-center"
                 />
               </div>

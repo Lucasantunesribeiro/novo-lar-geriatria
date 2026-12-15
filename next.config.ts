@@ -99,7 +99,10 @@ const nextConfig: NextConfig = {
         // em vez de a pagina virar erro 404.
         source: "/sobre/a-novo-lar",
         destination: "/sobre",
-        permanent: true,
+        // statusCode 301 em vez de permanent: true (que gera 308). A auditoria
+        // pede 301 explícito; o Google trata os dois igual, mas fica uniforme
+        // com o public/_redirects.
+        statusCode: 301,
       },
     ];
   },

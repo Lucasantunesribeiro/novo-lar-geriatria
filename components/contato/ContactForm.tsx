@@ -6,6 +6,7 @@ import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
+import { origemDoLead } from '@/lib/origem-lead'
 import { COMPANY_CONTACT, UNITS as UNIDADES_DO_SITE } from '@/lib/site-data'
 
 /** Textos do formulario. Vazio no Studio = o texto que ja estava aqui. */
@@ -93,7 +94,8 @@ export default function ContactForm({ textos }: { textos?: TextosDoFormulario } 
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(data),
+        // utm_term, gclid e página de entrada vão junto (lib/origem-lead.ts).
+        body: JSON.stringify({ ...data, origem: origemDoLead() }),
       })
 
       const result = await response.json()

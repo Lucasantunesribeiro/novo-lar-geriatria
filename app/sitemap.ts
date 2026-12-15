@@ -12,12 +12,29 @@ import {SERVICE_DETAILS} from '@/lib/services-data'
 import {COMPARATIVOS_SLUGS} from '@/app/(routes)/comparativos/[slug]/page'
 import {PERGUNTAS_SLUGS} from '@/app/(routes)/perguntas/[slug]/page'
 import {SITE_URL, toAbsoluteUrl} from '@/lib/seo/metadata'
+import ULTIMA_EDICAO_NO_CODIGO from '@/lib/seo/lastmod.json'
 
 // Mantem novas paginas do Studio no sitemap sem regenerar a cada minuto.
 // 1 dia, literal: o Next exige número fixo aqui. Ver CACHE_RESERVA_SEGUNDOS.
 export const revalidate = 86400
 
+// Último recurso: só vale para rota que ainda não está no lastmod.json.
 const STATIC_LAST_MODIFIED = new Date('2026-04-07T00:00:00.000Z')
+
+// Data do último commit que mexeu na pasta de cada página fixa, gerada por
+// scripts/gerar-lastmod.mjs (npm run lastmod). Antes, toda página fixa saía
+// com 07/04/2026 e o Google não tinha como saber qual mudou.
+const dataNoCodigo = (path: string): Date | undefined => {
+  const valor = (ULTIMA_EDICAO_NO_CODIGO as Record<string, string>)[path]
+  return valor ? new Date(valor) : undefined
+}
+
+// Página do Studio também tem layout no código: vale a mudança mais recente
+// entre as duas fontes.
+const maisRecente = (...datas: Array<Date | undefined>): Date | undefined =>
+  datas
+    .filter((d): d is Date => d instanceof Date && !Number.isNaN(d.getTime()))
+    .sort((a, b) => b.getTime() - a.getTime())[0]
 
 type SitemapEntry = MetadataRoute.Sitemap[number]
 
@@ -147,7 +164,7 @@ registerPaths(utilityPaths, {changeFrequency: 'monthly', priority: 0.7})
 
 const buildEntry = (path: string, config: EntryConfig): SitemapEntry => ({
   url: path === '/' ? SITE_URL : toAbsoluteUrl(path),
-  lastModified: config.lastModified || STATIC_LAST_MODIFIED,
+  lastModified: config.lastModified || dataNoCodigo(path) || STATIC_LAST_MODIFIED,
   changeFrequency: config.changeFrequency,
   priority: config.priority,
 })
@@ -217,7 +234,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     return buildEntry(page.path, {
       ...config,
-      lastModified: page._updatedAt ? new Date(page._updatedAt) : STATIC_LAST_MODIFIED,
+      lastModified:
+        maisRecente(page._updatedAt ? new Date(page._updatedAt) : undefined, dataNoCodigo(page.path)) ||
+        STATIC_LAST_MODIFIED,
     })
   })
 

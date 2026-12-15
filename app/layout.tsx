@@ -8,6 +8,7 @@ import { Suspense } from 'react'
 import Script from 'next/script'
 import { SITE_URL } from '@/lib/seo/metadata'
 import GoogleAnalytics from '@/components/analytics/GoogleAnalytics'
+import RastreioDeCliques from '@/components/analytics/RastreioDeCliques'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -126,6 +127,8 @@ export default function RootLayout({
           abre nada e o clique morria em silencio. No celular nao muda nada.
         */}
         <TelefoneNoComputador />
+        {/* Mede cliques de WhatsApp e telefone em qualquer página (lib/rastreio.ts). */}
+        <RastreioDeCliques />
         <CookieBannerWrapper />
       </body>
     </html>

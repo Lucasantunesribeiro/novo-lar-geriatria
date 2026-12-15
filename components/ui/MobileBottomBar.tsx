@@ -1,6 +1,7 @@
 'use client'
 
 import { MessageCircle, Phone } from 'lucide-react'
+import { registrarContato } from '@/lib/rastreio'
 
 interface MobileBottomBarProps {
   phoneNumber: string
@@ -18,23 +19,11 @@ export default function MobileBottomBar({
   whatsappNumber,
 }: MobileBottomBarProps) {
   const handlePhoneClick = () => {
-    if (typeof window !== 'undefined' && (window as any).dataLayer) {
-      (window as any).dataLayer.push({
-        event: 'click_tel',
-        button_location: 'mobile_bottom_bar',
-        phone_number: phoneNumber,
-      })
-    }
+    registrarContato('click_tel', 'mobile_bottom_bar', `tel:${phoneNumber}`)
   }
 
   const handleWhatsAppClick = () => {
-    if (typeof window !== 'undefined' && (window as any).dataLayer) {
-      (window as any).dataLayer.push({
-        event: 'click_whatsapp',
-        button_location: 'mobile_bottom_bar',
-        phone_number: whatsappNumber,
-      })
-    }
+    registrarContato('click_whatsapp', 'mobile_bottom_bar')
   }
 
   return (
@@ -44,6 +33,7 @@ export default function MobileBottomBar({
         <a
           href={`tel:${phoneNumber}`}
           onClick={handlePhoneClick}
+          data-rastreio="proprio"
           className="group flex flex-col items-center justify-center gap-1.5 bg-white px-3 py-3.5 transition-colors hover:bg-[#2C3E6B]/5 active:bg-[#2C3E6B]/10"
           aria-label={`Ligar para ${phoneDisplay}`}
         >
@@ -61,6 +51,7 @@ export default function MobileBottomBar({
           target="_blank"
           rel="noopener noreferrer"
           onClick={handleWhatsAppClick}
+          data-rastreio="proprio"
           className="group flex flex-col items-center justify-center gap-1.5 bg-white px-3 py-3.5 transition-colors hover:bg-[#10B981]/5 active:bg-[#10B981]/10"
           aria-label="Falar no WhatsApp"
         >

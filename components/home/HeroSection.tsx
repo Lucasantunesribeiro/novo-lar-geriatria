@@ -63,6 +63,7 @@ export default function HeroSection({
         fill
         className="absolute object-cover object-center lg:object-right top-[121px] lg:top-0"
         priority
+        sizes="100vw"
       />
 
       <div className="absolute inset-0 bg-white/60 lg:bg-transparent lg:hidden" />

@@ -1,4 +1,5 @@
 import { SITE_URL, toAbsoluteUrl } from '@/lib/seo/metadata'
+import { SOCIAL_LINKS } from '@/lib/site-data'
 
 interface LocalBusinessSchemaProps {
   name: string
@@ -25,7 +26,7 @@ interface LocalBusinessSchemaProps {
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`
 
 // "(51) 2797.0901" -> "+55 51 2797-0901". Só reformata; nunca cria número.
-function toInternationalPhone(phone: string): string | undefined {
+export function toInternationalPhone(phone: string): string | undefined {
   const digits = phone.replace(/\D/g, '')
   if (digits.length === 10 || digits.length === 11) {
     const ddd = digits.slice(0, 2)
@@ -167,7 +168,8 @@ export default function LocalBusinessSchema({
       name: 'Porto Alegre',
       '@id': 'https://www.wikidata.org/wiki/Q40269',
     },
-    sameAs: mapUrl ? [mapUrl] : undefined,
+    // Perfis oficiais da marca (lib/site-data.ts) + o Google Maps da unidade.
+    sameAs: [...SOCIAL_LINKS.map((link) => link.href), ...(mapUrl ? [mapUrl] : [])],
   }
 
   return (

@@ -177,7 +177,13 @@ export default function UnitsSection({
                   position: 'relative',
                 }}
               >
-                <Image src={unit.imageSrc} alt={unit.title} fill className="object-cover" />
+                <Image
+                  src={unit.imageSrc}
+                  alt={unit.title}
+                  fill
+                  sizes="(min-width: 1024px) 395px, 100vw"
+                  className="object-cover"
+                />
                 <div
                   className="absolute inset-0"
                   style={{

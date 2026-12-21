@@ -221,7 +221,7 @@ export default async function MoinhosAlzheimerPage() {
                   slug: 'moinhos-barao-de-santo-angelo',
                   title: 'Unidade Barão de Santo Ângelo',
                   address: 'Rua Barão de Santo Ângelo, 406 — Moinhos de Vento, Porto Alegre',
-                  detail: 'Ambiente acolhedor e acessível, com programação diária de atividades de estimulação cognitiva e equipe multidisciplinar presente 24h.',
+                  detail: 'Ambiente acolhedor e acessível, com programação diária de atividades de estimulação cognitiva e equipe técnica 24h por dia.',
                 },
               ].map((unit) => (
                 <div

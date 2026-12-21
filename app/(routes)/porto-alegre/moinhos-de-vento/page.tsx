@@ -18,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: seo?.description || 'Residencial geriátrico no bairro Moinhos de Vento em Porto Alegre. A Novo Lar Geriatria tem 2 unidades neste bairro, próximas ao Hospital Moinhos de Vento.',
     openGraph: {
       title: seo?.title || 'Casa de Repouso em Moinhos de Vento | Novo Lar Geriatria',
-      description: seo?.description || '2 unidades da Novo Lar Geriatria no bairro Moinhos de Vento, Porto Alegre. Atendimento 24h com equipe multidisciplinar em localização privilegiada.',
+      description: seo?.description || '2 unidades da Novo Lar Geriatria no bairro Moinhos de Vento, Porto Alegre. Equipe técnica 24h por dia e equipe multidisciplinar em localização privilegiada.',
       url: `${BASE_URL}/porto-alegre/moinhos-de-vento`,
       type: 'website',
       ...(seo?.ogImage?.url && { images: [{ url: seo.ogImage.url }] }),
@@ -38,7 +38,7 @@ const UNIDADES_MOINHOS = [
     slug: 'moinhos-barao-de-santo-angelo',
     address: 'Rua Barão de Santo Ângelo, 406',
     title: 'Unidade Barão de Santo Ângelo',
-    detail: 'Ambiente acolhedor e acessível com equipe multidisciplinar 24h e programação diária de atividades.',
+    detail: 'Ambiente acolhedor e acessível com equipe técnica 24h por dia e programação diária de atividades.',
   },
 ]
 
@@ -121,7 +121,7 @@ export default async function MoinhosDeVentoPage() {
                 </p>
                 <p className="text-base leading-relaxed text-gray-700">
                   Cada unidade mantém a mesma filosofia de cuidado da Novo Lar: equipe
-                  multidisciplinar presente 24h, rotina individualizada e comunicação transparente
+                  técnica 24h por dia, rotina individualizada e comunicação transparente
                   com as famílias.
                 </p>
               </div>
@@ -156,7 +156,7 @@ export default async function MoinhosDeVentoPage() {
               </h2>
               <p className="mx-auto mt-3 max-w-xl text-base text-gray-600">
                 Escolha a unidade mais conveniente para sua família. Ambas seguem o mesmo padrão
-                de cuidado e contam com equipe completa presente 24 horas.
+                de cuidado e contam com equipe técnica 24h por dia.
               </p>
             </div>
             <div className="grid gap-6 sm:grid-cols-2">

@@ -134,7 +134,7 @@ export default function LocalBusinessSchema({
           itemOffered: {
             '@type': 'Service',
             name: 'Hospedagem Assistida 24h',
-            description: 'Acompanhamento e cuidado integral com equipe multidisciplinar disponível 24 horas',
+            description: 'Acompanhamento e cuidado integral com equipe técnica 24h por dia e equipe multidisciplinar',
           },
         },
         {

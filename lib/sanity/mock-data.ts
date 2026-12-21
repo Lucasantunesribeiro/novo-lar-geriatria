@@ -47,9 +47,9 @@ export const mockUnits = [
       }
     ],
     description: 'Unidade localizada no coração do bairro Moinhos de Vento, oferecendo cuidado especializado e ambiente acolhedor.',
-    detailedDescription: 'Nossa unidade em Moinhos de Vento combina localização privilegiada com infraestrutura completa para cuidados geriátricos. Com equipe multidisciplinar disponível 24 horas e ambiente projetado para o conforto e bem-estar dos nossos hóspedes.',
+    detailedDescription: 'Nossa unidade em Moinhos de Vento combina localização privilegiada com infraestrutura completa para cuidados geriátricos. Com equipe técnica 24h por dia, equipe multidisciplinar e ambiente projetado para o conforto e bem-estar dos nossos hóspedes.',
     features: [
-      'Equipe multidisciplinar 24h',
+      'Equipe técnica 24h por dia',
       'Quartos individuais e compartilhados',
       'Área de convivência ampla',
       'Áreas de convivência amplas',
@@ -70,7 +70,7 @@ export const mockUnits = [
       }
     ],
     seoTitle: 'Casa de Repouso Moinhos de Vento - Luciana de Abreu | Novo Lar Geriatria',
-    seoDescription: 'Casa de repouso em Moinhos de Vento com equipe multidisciplinar 24h, ambiente acolhedor e cuidado especializado para idosos.',
+    seoDescription: 'Casa de repouso em Moinhos de Vento com equipe técnica 24h por dia, ambiente acolhedor e cuidado especializado para idosos.',
     seoKeywords: ['casa de repouso moinhos de vento', 'residencial para idosos porto alegre', 'cuidados geriátricos']
   },
   {
@@ -118,7 +118,7 @@ export const mockUnits = [
       'Alimentação personalizada',
       'Fisioterapia',
       'Atividades terapêuticas',
-      'Monitoramento médico constante'
+      'Acompanhamento médico e equipe técnica 24h por dia'
     ],
     hours: 'Equipe 24h · Atendimento comercial 9h às 19h',
     faq: [

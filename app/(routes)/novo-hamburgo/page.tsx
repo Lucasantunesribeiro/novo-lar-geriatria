@@ -15,7 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const seo = page?.seo
   return {
     title: seo?.title || 'Casa de Repouso para Idosos de Novo Hamburgo — Residencial em Porto Alegre | Novo Lar',
-    description: seo?.description || 'Família em Novo Hamburgo buscando casa de repouso? A Novo Lar Geriatria fica em Porto Alegre, a 45–60 minutos pela BR-116. 3 unidades com médico geriatra e equipe 24h.',
+    description: seo?.description || 'Família em Novo Hamburgo buscando casa de repouso? A Novo Lar Geriatria fica em Porto Alegre, a 45–60 minutos pela BR-116. 3 unidades com médico geriatra e equipe técnica 24h por dia.',
     openGraph: {
       title: seo?.title || 'Casa de Repouso para Famílias de Novo Hamburgo | Novo Lar Geriatria — Porto Alegre',
       description: seo?.description || 'Residencial geriátrico em Porto Alegre para famílias de Novo Hamburgo. Equipe técnica 24h por dia e acompanhamento de médico geriatra.',
@@ -66,7 +66,7 @@ export default async function NovoHamburgoPage() {
       />
       <ServiceSchema
         name="Casa de Repouso para idosos de Novo Hamburgo em Porto Alegre"
-        description="Residencial geriátrico em Porto Alegre para famílias de Novo Hamburgo, com médico geriatra e equipe multidisciplinar 24h."
+        description="Residencial geriátrico em Porto Alegre para famílias de Novo Hamburgo, com médico geriatra e equipe técnica 24h por dia."
         url={`${BASE_URL}/novo-hamburgo`}
         areaServed="Novo Hamburgo e Vale do Sinos"
       />

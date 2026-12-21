@@ -2,7 +2,7 @@ import { makeSeoPage } from '@/lib/utils/seoPageFactory'
 
 const { generateMetadata, PageComponent } = makeSeoPage('/alvorada', {
   title: 'Casa de Repouso Próxima a Alvorada | Novo Lar Geriatria Porto Alegre',
-  description: 'Famílias de Alvorada encontram na Novo Lar Geriatria cuidados geriátricos completos em Porto Alegre. Equipe multidisciplinar 24h. Visitas das 8h30 às 18h.',
+  description: 'Famílias de Alvorada encontram na Novo Lar Geriatria cuidados geriátricos completos em Porto Alegre. Equipe técnica 24h por dia. Visitas das 8h30 às 18h.',
 })
 
 export { generateMetadata }

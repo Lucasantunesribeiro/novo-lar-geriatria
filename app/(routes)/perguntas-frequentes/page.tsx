@@ -47,7 +47,7 @@ const FAQS = [
   },
   {
     question: 'Quais são os diferenciais da Novo Lar Geriatria?',
-    answer: 'Nossos principais diferenciais incluem: mais de 30 anos de experiência, equipe multidisciplinar 24h, três unidades em Porto Alegre (duas em Moinhos de Vento e uma no Passo d\'Areia), estrutura acessível, programação diária de atividades terapêuticas, nutrição individualizada e atendimento humanizado com comunicação transparente com familiares.',
+    answer: 'Nossos principais diferenciais incluem: mais de 30 anos de experiência, equipe técnica 24h por dia, três unidades em Porto Alegre (duas em Moinhos de Vento e uma no Passo d\'Areia), estrutura acessível, programação diária de atividades terapêuticas, nutrição individualizada e atendimento humanizado com comunicação transparente com familiares.',
   },
   {
     question: 'Posso visitar as unidades antes de decidir pela hospedagem?',

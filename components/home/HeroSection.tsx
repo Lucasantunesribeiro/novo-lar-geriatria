@@ -24,7 +24,7 @@ interface HeroSectionProps {
 const DEFAULT_STATS: HeroStat[] = [
   { description: '+30 anos de experiência em cuidado geriátrico' },
   { description: "Unidades em Moinhos de Vento e Passo d'Areia, em Porto Alegre" },
-  { description: 'Equipe multidisciplinar 24 horas por dia' },
+  { description: 'Equipe técnica 24h por dia' },
 ]
 
 function getStatLabel(stat?: HeroStat) {

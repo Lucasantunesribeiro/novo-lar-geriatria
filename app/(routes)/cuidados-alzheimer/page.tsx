@@ -179,7 +179,7 @@ export default async function CuidadosAlzheimerPage() {
                   <HeartHandshake className="h-6 w-6 text-[#2E7B7F]" />
                 </div>
                 <h2 className="mb-4 text-2xl font-bold text-[#2C3E6B]">
-                  Equipe multidisciplinar presente 24h
+                  Equipe técnica 24h por dia
                 </h2>
                 <p className="mb-4 text-base leading-relaxed text-gray-700">
                   O cuidado com Alzheimer exige colaboração entre diferentes especialidades. Nossa equipe

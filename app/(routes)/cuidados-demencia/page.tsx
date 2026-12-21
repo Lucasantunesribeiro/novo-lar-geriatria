@@ -18,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: seo?.description || 'Residencial geriátrico especializado no cuidado de idosos com demência em Porto Alegre. Equipe treinada para demência vascular, senil, Lewy body e outras formas. Ambiente seguro 24h.',
     openGraph: {
       title: seo?.title || 'Cuidados para Demência em Idosos | Novo Lar Geriatria Porto Alegre',
-      description: seo?.description || 'Cuidados especializados para idosos com demência em Porto Alegre. Equipe multidisciplinar 24h, ambiente seguro, rotina estruturada e suporte à família.',
+      description: seo?.description || 'Cuidados especializados para idosos com demência em Porto Alegre. Equipe técnica 24h por dia, ambiente seguro, rotina estruturada e suporte à família.',
       url: `${BASE_URL}/cuidados-demencia`,
       type: 'website',
       ...(seo?.ogImage?.url && { images: [{ url: seo.ogImage.url }] }),

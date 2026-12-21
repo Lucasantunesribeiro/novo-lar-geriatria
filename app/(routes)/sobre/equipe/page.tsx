@@ -42,11 +42,11 @@ const SPECIALISTS = [
 import type { Metadata } from 'next'
 
 const fallbackMetadata: Metadata = {
-  title: 'Equipe Multidisciplinar 24h - Profissionais Especializados | Novo Lar Geriatria',
+  title: 'Equipe técnica 24h por dia - Profissionais Especializados | Novo Lar Geriatria',
   description: 'Equipe técnica 24h por dia, médicos geriatras, enfermeiros, fisioterapeutas, nutricionistas e psicólogos dedicados ao cuidado integral de idosos em Porto Alegre.',
   keywords: ['equipe geriátrica porto alegre', 'médicos geriatras', 'enfermagem 24 horas', 'fisioterapia idosos', 'nutricionista geriátrico', 'psicólogo terceira idade', 'equipe multidisciplinar'],
   openGraph: {
-    title: 'Equipe Multidisciplinar 24h - Profissionais Especializados | Novo Lar Geriatria',
+    title: 'Equipe técnica 24h por dia - Profissionais Especializados | Novo Lar Geriatria',
     description: 'Equipe técnica 24h por dia, médicos geriatras, enfermeiros, fisioterapeutas, nutricionistas e psicólogos dedicados ao cuidado integral de idosos em Porto Alegre.',
     url: '/sobre/equipe',
     type: 'website',
@@ -61,7 +61,7 @@ const fallbackMetadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Equipe Multidisciplinar 24h | Novo Lar Geriatria',
+    title: 'Equipe técnica 24h por dia | Novo Lar Geriatria',
     description: 'Profissionais especializados em geriatria dedicados ao cuidado integral de idosos em Porto Alegre.',
     images: ['/fotos-sobre/Moinhos de Vento - Rua Luciana de Abreu 151/2.jpeg'],
   },
@@ -104,7 +104,7 @@ function LegacyEquipePage({
     diferencial?.paragrafos && diferencial.paragrafos.length > 0
       ? diferencial.paragrafos
       : [
-          'Nossa equipe multidisciplinar está presente 24 horas por dia, trabalhando de forma integrada para proporcionar o melhor cuidado aos nossos residentes.',
+          'Nossa equipe técnica está presente 24h por dia e trabalha de forma integrada com a equipe multidisciplinar para proporcionar o melhor cuidado aos nossos residentes.',
           'Cada profissional é cuidadosamente selecionado e capacitado para oferecer um atendimento personalizado, respeitando as necessidades individuais de cada residente.',
         ]
 
@@ -133,7 +133,7 @@ function LegacyEquipePage({
               className={cx('mt-3 text-4xl font-bold text-white md:text-5xl', classeTexto(hero?.estiloTitulo))}
               style={estiloDeTexto(hero?.estiloTitulo)}
             >
-              {hero?.titulo || 'Equipe Multidisciplinar 24h'}
+              {hero?.titulo || 'Equipe técnica 24h por dia'}
             </h1>
 
             {/* Breadcrumb */}

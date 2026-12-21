@@ -18,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: seo?.description || 'Residencial geriátrico em Porto Alegre com equipe clínica completa: médico geriatra, enfermagem 24h, fisioterapia, nutrição e terapia ocupacional.',
     openGraph: {
       title: seo?.title || 'Residencial Geriátrico em Porto Alegre | Novo Lar Geriatria',
-      description: seo?.description || 'Atendimento clínico especializado em residencial geriátrico de Porto Alegre. Médico geriatra, equipe multidisciplinar 24h e protocolos individualizados.',
+      description: seo?.description || 'Atendimento clínico especializado em residencial geriátrico de Porto Alegre. Médico geriatra, equipe técnica 24h por dia e protocolos individualizados.',
       url: `${BASE_URL}/residencial-geriatrico-porto-alegre`,
       type: 'website',
       ...(seo?.ogImage?.url && { images: [{ url: seo.ogImage.url }] }),
@@ -88,7 +88,7 @@ export default async function ResidencialGeriatricoPage() {
             <p className="mt-4 max-w-2xl text-lg text-white/85 leading-relaxed">
               A Novo Lar Geriatria é um residencial geriátrico especializado em Porto Alegre que combina
               a qualidade de vida de uma residência com a assistência clínica de uma instituição de saúde —
-              médico geriatra, equipe multidisciplinar 24h e protocolos individualizados para cada residente.
+              médico geriatra, equipe técnica 24h por dia e protocolos individualizados para cada residente.
             </p>
             <div className="mt-6 h-px w-24 bg-[#D4A853]" />
             <nav aria-label="Breadcrumb" className="mt-4">
@@ -160,7 +160,7 @@ export default async function ResidencialGeriatricoPage() {
               </div>
               <p className="mb-2 text-xs font-bold uppercase tracking-widest text-[#D4A853]">Equipe clínica</p>
               <h2 className="text-3xl font-bold text-[#2C3E6B]">
-                Profissionais presentes 24 horas por dia
+                Equipe técnica 24h por dia
               </h2>
               <p className="mx-auto mt-3 max-w-xl text-base text-gray-600">
                 Cada especialidade atua de forma integrada, com comunicação constante sobre

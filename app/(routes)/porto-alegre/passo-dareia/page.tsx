@@ -106,7 +106,7 @@ export default async function PassoDareiaPage() {
                 </p>
                 <p className="text-base leading-relaxed text-gray-700">
                   A unidade do Passo d'Areia segue exatamente o mesmo protocolo de cuidado das
-                  unidades em Moinhos de Vento: equipe multidisciplinar 24h, rotina individualizada,
+                  unidades em Moinhos de Vento: equipe técnica 24h por dia, rotina individualizada,
                   atividades terapêuticas diárias e comunicação aberta com as famílias.
                 </p>
               </div>
@@ -154,7 +154,7 @@ export default async function PassoDareiaPage() {
                 </div>
                 <p className="mb-4 text-sm leading-relaxed text-gray-600">
                   Estrutura completa com quartos acessíveis, área de convivência, equipe
-                  multidisciplinar 24h e programação diária de atividades terapêuticas e recreativas.
+                  técnica 24h por dia e programação diária de atividades terapêuticas e recreativas.
                 </p>
                 <Link
                   href="/unidade-novo-lar-geriatria"

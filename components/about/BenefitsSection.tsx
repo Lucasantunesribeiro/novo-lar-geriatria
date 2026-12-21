@@ -7,8 +7,8 @@ const BENEFITS = [
     icon: Heart,
   },
   {
-    title: 'Equipe multidisciplinar 24h',
-    description: 'Enfermagem e cuidadores 24 horas, com médicos e terapeutas em escala',
+    title: 'Equipe técnica 24h por dia',
+    description: 'Enfermagem e cuidadores, com médicos e terapeutas em escala',
     icon: Users,
   },
   {

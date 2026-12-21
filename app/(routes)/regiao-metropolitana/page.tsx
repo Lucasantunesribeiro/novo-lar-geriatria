@@ -18,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: seo?.description || 'Procurando casa de repouso na Grande Porto Alegre? A Novo Lar Geriatria tem 3 unidades em Porto Alegre, acessíveis para famílias de toda a região metropolitana.',
     openGraph: {
       title: seo?.title || 'Casa de Repouso — Região Metropolitana de Porto Alegre | Novo Lar Geriatria',
-      description: seo?.description || 'Residencial geriátrico em Porto Alegre atendendo famílias de toda a Grande Porto Alegre. Equipe multidisciplinar 24h, 3 unidades e mais de 30 anos de experiência.',
+      description: seo?.description || 'Residencial geriátrico em Porto Alegre atendendo famílias de toda a Grande Porto Alegre. Equipe técnica 24h por dia, 3 unidades e mais de 30 anos de experiência.',
       url: `${BASE_URL}/regiao-metropolitana`,
       type: 'website',
       ...(seo?.ogImage?.url && { images: [{ url: seo.ogImage.url }] }),

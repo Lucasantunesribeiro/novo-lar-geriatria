@@ -228,7 +228,7 @@ export default defineType({
               name: 'href',
               title: 'Link de discagem',
               type: 'string',
-              description: 'Ex: tel:+555133467620',
+              description: 'Ex: tel:5133769462',
               validation: (Rule) => Rule.required(),
             }),
           ],

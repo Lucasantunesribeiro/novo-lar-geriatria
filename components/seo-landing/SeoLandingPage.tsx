@@ -63,7 +63,7 @@ export async function SeoLandingPage({ data }: { data: SanityPageData }) {
 
       {/* Render all sections */}
       {sections.map((section, i) => (
-        <SectionRenderer key={section._key || i} section={section} />
+        <SectionRenderer key={section._key || i} section={section} caminho={data.path} />
       ))}
 
       <FooterWrapper />

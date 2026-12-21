@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import HeaderWrapper from '@/components/layout/HeaderWrapper'
 import FooterWrapper from '@/components/layout/FooterWrapper'
-import { COMPANY_CONTACT, getUnitPath } from '@/lib/site-data'
+import { COMPANY_CONTACT, UNIT_CONTACT_GROUPS, getUnitPath } from '@/lib/site-data'
 import { BreadcrumbSchema, ServiceSchema } from '@/components/seo/JsonLd'
 import { CheckCircle2, Phone, MessageCircle, ArrowRight, Brain, MapPin, Heart } from 'lucide-react'
 import { getPageByPath } from '@/lib/sanity/queries'
@@ -294,11 +294,11 @@ export default async function MoinhosAlzheimerPage() {
               Falar por WhatsApp
             </a>
             <a
-              href={`tel:${COMPANY_CONTACT.centralPhoneDigits}`}
+              href={`tel:${UNIT_CONTACT_GROUPS[0].phoneDigits}`}
               className="inline-flex items-center gap-2 rounded-full border-2 border-white/60 px-8 py-3.5 text-sm font-bold text-white transition hover:border-white hover:bg-white/10"
             >
               <Phone className="h-4 w-4" />
-              {COMPANY_CONTACT.centralPhoneDisplay}
+              {UNIT_CONTACT_GROUPS[0].phoneDisplay}
             </a>
           </div>
         </div>

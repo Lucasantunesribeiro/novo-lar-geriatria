@@ -18,13 +18,13 @@ import { BlogPostsSectionRenderer } from './sections/BlogPostsSectionRenderer'
 
 type AnySection = any
 
-export function SectionRenderer({ section }: { section: Record<string, any> }) {
+export function SectionRenderer({ section, caminho }: { section: Record<string, any>; caminho?: string }) {
   const s = section as AnySection
   switch (section._type) {
     case 'heroSection':
       return <HeroSectionRenderer data={s} />
     case 'seoHeroSection':
-      return <SeoHero data={s} />
+      return <SeoHero data={s} caminho={caminho} />
     case 'richTextSection':
       return <RichTextSectionRenderer data={s} />
     case 'checklistSection':
@@ -54,7 +54,7 @@ export function SectionRenderer({ section }: { section: Record<string, any> }) {
     case 'blogPostsSection':
       return <BlogPostsSectionRenderer data={s} />
     case 'ctaSection':
-      return <CtaSectionRenderer data={s} />
+      return <CtaSectionRenderer data={s} caminho={caminho} />
     default:
       return null
   }

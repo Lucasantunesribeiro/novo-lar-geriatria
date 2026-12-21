@@ -73,6 +73,19 @@ export const COMPANY_CONTACT = {
 }
 
 /**
+ * Telefone fixo que a página deve mostrar. As páginas do bairro Moinhos de
+ * Vento falam das unidades Luciana de Abreu e Barão de Santo Ângelo, então
+ * usam o número delas; todas as outras usam o da central.
+ */
+export function telefoneDaPagina(caminho?: string): { digitos: string; texto: string } {
+  if (caminho?.startsWith('/porto-alegre/moinhos-de-vento')) {
+    const moinhos = UNIT_CONTACT_GROUPS[0]
+    return { digitos: moinhos.phoneDigits, texto: moinhos.phoneDisplay }
+  }
+  return { digitos: COMPANY_CONTACT.centralPhoneDigits, texto: COMPANY_CONTACT.centralPhoneDisplay }
+}
+
+/**
  * Link do WhatsApp da central. Com mensagem, a conversa já abre com o texto
  * escrito (ex.: "Quero saber sobre hospedagem temporária"), e a equipe sabe
  * de onde veio o contato sem precisar perguntar.

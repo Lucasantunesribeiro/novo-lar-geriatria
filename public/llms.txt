@@ -20,7 +20,7 @@ Os dados abaixo são os mesmos publicados nas páginas do site. Valores de mensa
 ## Serviços
 
 - [Hospedagem assistida 24h](https://geriatrianovolar.com.br/servicos/hospedagem-assistida-24h)
-- [Enfermagem e médico 24h](https://geriatrianovolar.com.br/servicos/enfermagem-medico-24h)
+- [Equipe técnica 24h por dia](https://geriatrianovolar.com.br/servicos/enfermagem-medico-24h)
 - [Nutrição individualizada](https://geriatrianovolar.com.br/servicos/nutricao-individualizada)
 - [Terapia ocupacional](https://geriatrianovolar.com.br/servicos/terapia-ocupacional)
 - [Musicoterapia e socialização](https://geriatrianovolar.com.br/servicos/musicoterapia-socializacao)

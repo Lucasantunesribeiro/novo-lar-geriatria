@@ -55,7 +55,7 @@ const CUIDADOS = [
   'Rotina diária estruturada e previsível para reduzir desorientação e agitação',
   'Estimulação cognitiva com atividades adaptadas ao grau de comprometimento',
   'Musicoterapia e reminiscência para resgate afetivo e bem-estar emocional',
-  'Monitoramento neurológico e ajuste de medicamentos com médico geriatra presente',
+  'Monitoramento neurológico e ajuste de medicamentos com médico geriatra, e equipe técnica 24h por dia',
   'Fisioterapia e terapia ocupacional para preservar mobilidade e autonomia funcional',
   'Nutrição adaptada com texturas modificadas quando necessário',
   'Suporte psicológico ao residente e orientações regulares à família',
@@ -220,7 +220,7 @@ export default async function CuidadosDemenciaPage() {
                   {[
                     { label: 'Terapia Ocupacional', href: '/servicos/terapia-ocupacional' },
                     { label: 'Musicoterapia e Socialização', href: '/servicos/musicoterapia-socializacao' },
-                    { label: 'Médico e Enfermagem 24h', href: '/servicos/enfermagem-medico-24h' },
+                    { label: 'Equipe técnica 24h por dia', href: '/servicos/enfermagem-medico-24h' },
                     { label: 'Hospedagem Assistida 24h', href: '/servicos/hospedagem-assistida-24h' },
                     { label: 'Cuidados para Alzheimer', href: '/cuidados-alzheimer' },
                     { label: 'Ver todos os serviços', href: '/servicos' },

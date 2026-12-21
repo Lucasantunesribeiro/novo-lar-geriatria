@@ -43,11 +43,11 @@ import type { Metadata } from 'next'
 
 const fallbackMetadata: Metadata = {
   title: 'Equipe Multidisciplinar 24h - Profissionais Especializados | Novo Lar Geriatria',
-  description: 'Equipe multidisciplinar 24 horas com médicos geriatras, enfermeiros, fisioterapeutas, nutricionistas e psicólogos dedicados ao cuidado integral de idosos em Porto Alegre.',
+  description: 'Equipe técnica 24h por dia, médicos geriatras, enfermeiros, fisioterapeutas, nutricionistas e psicólogos dedicados ao cuidado integral de idosos em Porto Alegre.',
   keywords: ['equipe geriátrica porto alegre', 'médicos geriatras', 'enfermagem 24 horas', 'fisioterapia idosos', 'nutricionista geriátrico', 'psicólogo terceira idade', 'equipe multidisciplinar'],
   openGraph: {
     title: 'Equipe Multidisciplinar 24h - Profissionais Especializados | Novo Lar Geriatria',
-    description: 'Equipe multidisciplinar 24 horas com médicos geriatras, enfermeiros, fisioterapeutas, nutricionistas e psicólogos dedicados ao cuidado integral de idosos em Porto Alegre.',
+    description: 'Equipe técnica 24h por dia, médicos geriatras, enfermeiros, fisioterapeutas, nutricionistas e psicólogos dedicados ao cuidado integral de idosos em Porto Alegre.',
     url: '/sobre/equipe',
     type: 'website',
     images: [

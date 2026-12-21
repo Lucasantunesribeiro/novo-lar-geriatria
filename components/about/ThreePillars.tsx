@@ -5,7 +5,7 @@ const PILLARS = [
   },
   {
     title: 'Equipe',
-    description: 'Médicos geriatras, enfermeiros, fisioterapeutas, terapeutas ocupacionais e musicoterapeutas atuam em regime integral.',
+    description: 'Médicos geriatras, enfermeiros, fisioterapeutas, terapeutas ocupacionais e musicoterapeutas atuam de forma integrada.',
   },
   {
     title: 'Famílias',

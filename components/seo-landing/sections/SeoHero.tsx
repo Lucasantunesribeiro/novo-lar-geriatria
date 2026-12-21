@@ -43,7 +43,7 @@ interface SeoHeroData {
 /** A caixa da direita como esta no ar hoje. Vazio no Studio cai aqui. */
 const BENEFICIOS_PADRAO = [
   'Planos permanentes ou temporários totalmente personalizados conforme perfil clínico e necessidades de cada família',
-  'Equipe multidisciplinar completa presente 24h: médico geriatra, enfermeiros, fisioterapeutas, nutricionistas, psicólogos e terapeutas ocupacionais',
+  'Equipe técnica 24h por dia e equipe multidisciplinar completa: médico geriatra, enfermeiros, fisioterapeutas, nutricionistas, psicólogos e terapeutas ocupacionais',
   'Ambientes totalmente acessíveis com pisos antiderrapantes, corrimãos e salas de convivência climatizadas',
   'Quartos individuais ou compartilhados com camas hospitalares, climatização, banheiros adaptados e sistema de chamada de emergência',
   'Programação diária supervisionada: atividades terapêuticas, recreativas, culturais, fisioterapia em grupo e celebrações especiais',

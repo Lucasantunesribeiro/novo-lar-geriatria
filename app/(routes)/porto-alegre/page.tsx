@@ -29,7 +29,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const DIFERENCIAIS = [
-  'Equipe multidisciplinar 24h: médico geriatra, enfermeiros, fisioterapeutas e terapeutas',
+  'Equipe técnica 24h por dia e equipe multidisciplinar com médico geriatra, enfermeiros, fisioterapeutas e terapeutas',
   'Hospedagem permanente ou temporária com plano individualizado',
   'Estrutura completa: quartos acessíveis e sala de convivência',
   'Nutrição especializada em geriatria com 6 refeições diárias',
@@ -59,7 +59,7 @@ export default async function PortoAlegreePage() {
       />
       <ServiceSchema
         name="Residencial Geriátrico em Porto Alegre"
-        description="Cuidados especializados 24h para idosos em Porto Alegre, com médico geriatra, enfermagem, fisioterapia e atividades terapêuticas em 3 unidades."
+        description="Cuidados especializados para idosos em Porto Alegre, com equipe técnica 24h por dia, médico geriatra, enfermagem, fisioterapia e atividades terapêuticas em 3 unidades."
         url={`${BASE_URL}/porto-alegre`}
         areaServed="Porto Alegre"
       />
@@ -120,13 +120,13 @@ export default async function PortoAlegreePage() {
                 </p>
                 <p className="mb-6 text-base leading-relaxed text-gray-700">
                   Nossas três unidades funcionam como residências geriátricas completas — combinando hotelaria
-                  de qualidade, assistência médica e de enfermagem 24 horas, fisioterapia, nutrição
+                  de qualidade, equipe técnica 24h por dia, assistência médica, fisioterapia, nutrição
                   individualizada e atividades terapêuticas diárias.
                 </p>
                 <div className="flex items-center gap-3 rounded-xl border border-[#D4A853]/30 bg-[#D4A853]/5 px-5 py-4">
                   <Clock className="h-5 w-5 flex-shrink-0 text-[#D4A853]" />
                   <p className="text-sm font-medium text-[#2C3E6B]">
-                    Atendimento comercial das 9h às 19h · Equipe clínica presente 24h por dia
+                    Atendimento comercial das 9h às 19h · Equipe técnica 24h por dia
                   </p>
                 </div>
               </div>
@@ -240,7 +240,7 @@ export default async function PortoAlegreePage() {
             <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
               {[
                 { label: 'Hospedagem assistida 24h', href: '/servicos/hospedagem-assistida-24h' },
-                { label: 'Médico e enfermagem 24h', href: '/servicos/enfermagem-medico-24h' },
+                { label: 'Equipe técnica 24h por dia', href: '/servicos/enfermagem-medico-24h' },
                 { label: 'Nutrição individualizada', href: '/servicos/nutricao-individualizada' },
                 { label: 'Fisioterapia', href: '/servicos' },
                 { label: 'Terapia ocupacional', href: '/servicos/terapia-ocupacional' },

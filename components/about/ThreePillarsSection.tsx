@@ -38,8 +38,8 @@ export default function ThreePillarsSection({
       image: '/sobre-cuidado/1.png'
     },
     {
-      title: 'Equipe multidisciplinar 24h',
-      description: 'Médicos geriatras, enfermeiros, fisioterapeutas, terapeutas ocupacionais e musicoterapeutas atuam em regime integral.',
+      title: 'Equipe técnica 24h por dia',
+      description: 'Médicos geriatras, enfermeiros, fisioterapeutas, terapeutas ocupacionais e musicoterapeutas atuam de forma integrada.',
       image: '/sobre-cuidado/2.png'
     },
     {

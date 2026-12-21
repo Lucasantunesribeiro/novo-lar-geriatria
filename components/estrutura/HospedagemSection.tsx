@@ -4,7 +4,7 @@ export default function HospedagemSection() {
   const benefits = [
     'Suítes individuais ou compartilhadas com banheiro adaptado',
     'Equipe de enfermagem e cuidadores 24 horas',
-    'Médico de plantão para urgências e acompanhamento',
+    'Acompanhamento de médico geriatra',
     'Monitoramento contínuo de saúde e bem-estar',
     'Atividades terapêuticas e socialização diária',
     'Nutrição balanceada com 6 refeições ao dia',

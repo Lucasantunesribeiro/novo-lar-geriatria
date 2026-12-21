@@ -138,7 +138,7 @@ export default function EnfermagemSection() {
                 margin: 0,
               }}
             >
-              Enfermagem e médico 24h
+              Equipe técnica 24h por dia
             </h2>
 
             {/* Benefits List */}

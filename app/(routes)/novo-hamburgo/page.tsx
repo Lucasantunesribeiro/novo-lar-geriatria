@@ -18,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: seo?.description || 'Família em Novo Hamburgo buscando casa de repouso? A Novo Lar Geriatria fica em Porto Alegre, a 45–60 minutos pela BR-116. 3 unidades com médico geriatra e equipe 24h.',
     openGraph: {
       title: seo?.title || 'Casa de Repouso para Famílias de Novo Hamburgo | Novo Lar Geriatria — Porto Alegre',
-      description: seo?.description || 'Residencial geriátrico em Porto Alegre para famílias de Novo Hamburgo. Cuidados especializados 24h com médico geriatra e equipe multidisciplinar.',
+      description: seo?.description || 'Residencial geriátrico em Porto Alegre para famílias de Novo Hamburgo. Acompanhamento de médico geriatra e equipe técnica 24h por dia.',
       url: `${BASE_URL}/novo-hamburgo`,
       type: 'website',
       ...(seo?.ogImage?.url && { images: [{ url: seo.ogImage.url }] }),
@@ -28,7 +28,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const DIFERENCIAIS = [
-  'Médico geriatra residente com plano de cuidados individualizado para cada morador',
+  'Médico geriatra com plano de cuidados individualizado para cada morador',
   'Equipe multidisciplinar: enfermagem 24h, fisioterapia, nutrição, terapia ocupacional e psicologia',
   'Estrutura adaptada para idosos com mobilidade reduzida, demências e alta dependência',
   'Visitação aberta — famílias de Novo Hamburgo podem visitar sem restrição de horário',

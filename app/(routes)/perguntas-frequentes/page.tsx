@@ -43,7 +43,7 @@ export async function generateMetadata(): Promise<Metadata> {
 const FAQS = [
   {
     question: 'Como funciona a hospedagem assistida para idosos na Novo Lar?',
-    answer: 'A hospedagem assistida da Novo Lar oferece cuidado integral 24 horas com equipe multidisciplinar incluindo médicos geriatras, enfermeiros, fisioterapeutas, nutricionistas e terapeutas ocupacionais. Oferecemos planos permanentes ou temporários adaptados ao grau de dependência de cada residente, com acompanhamento individualizado e ambiente acolhedor.',
+    answer: 'A hospedagem assistida da Novo Lar oferece cuidado integral com equipe técnica 24h por dia e equipe multidisciplinar com médicos geriatras, enfermeiros, fisioterapeutas, nutricionistas e terapeutas ocupacionais. Oferecemos planos permanentes ou temporários adaptados ao grau de dependência de cada residente, com acompanhamento individualizado e ambiente acolhedor.',
   },
   {
     question: 'Quais são os diferenciais da Novo Lar Geriatria?',

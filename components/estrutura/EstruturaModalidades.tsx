@@ -17,7 +17,7 @@ const MODALIDADES_PADRAO = [
     icon: Home,
     titulo: 'Hospedagem permanente',
     descricao:
-      'Acolhimento contínuo com acompanhamento 24h da equipe de enfermagem, médico geriatra e profissionais de apoio. Ideal para quem busca rotina estável, estímulos diários e convivência em um ambiente seguro.',
+      'Acolhimento contínuo com equipe técnica 24h por dia, acompanhamento de médico geriatra e profissionais de apoio. Ideal para quem busca rotina estável, estímulos diários e convivência em um ambiente seguro.',
     itens: [
       'Planos personalizados que respeitam preferências e histórico clínico',
       'Rotinas com terapias, alimentação supervisionada e estímulos cognitivos',
@@ -30,7 +30,7 @@ const MODALIDADES_PADRAO = [
     descricao:
       'Períodos flexíveis para famílias que precisam de suporte em viagens, férias ou diante de mudanças na rotina. A equipe garante continuidade dos cuidados e integração com o plano já adotado pelos familiares.',
     itens: [
-      'Estadas planejadas com acompanhamento médico e de enfermagem integral',
+      'Estadas planejadas com equipe técnica 24h por dia e acompanhamento médico',
       'Atividades diárias que estimulam autonomia e socialização',
       'Transição tranquila entre o lar e a clínica, com orientação à família',
     ],

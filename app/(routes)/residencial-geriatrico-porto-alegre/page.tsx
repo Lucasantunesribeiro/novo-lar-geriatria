@@ -210,7 +210,6 @@ export default async function ResidencialGeriatricoPage() {
                     'Ambiente clínico e impessoal',
                     'Rotina hospitalar padronizada',
                     'Isolamento social frequente',
-                    'Visitas restritas por horário',
                     'Foco em tratamento agudo',
                     'Não indicado para permanência longa',
                   ].map((item, i) => (

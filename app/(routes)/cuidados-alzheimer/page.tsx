@@ -200,8 +200,8 @@ export default async function CuidadosAlzheimerPage() {
                 </h2>
                 <p className="mb-4 text-base leading-relaxed text-gray-700">
                   Sabemos que a família também sofre com o diagnóstico de Alzheimer. Por isso, oferecemos
-                  orientações regulares, comunicação aberta sobre a evolução do residente e visitas
-                  diárias liberadas para que o vínculo familiar se mantenha forte.
+                  orientações regulares e comunicação aberta sobre a evolução do residente, para que o
+                  vínculo familiar se mantenha forte. Visitas das 8h30 às 18h.
                 </p>
                 <p className="text-base leading-relaxed text-gray-700">
                   Nossa equipe está disponível para esclarecer dúvidas, alinhar expectativas e oferecer

@@ -62,7 +62,7 @@ export const mockUnits = [
     faq: [
       {
         question: 'Quais são os horários de visita?',
-        answer: 'As visitas são abertas todos os dias. Combine o melhor horário com a equipe.'
+        answer: 'Visitas das 8h30 às 18h.'
       },
       {
         question: 'Qual é a formação da equipe?',

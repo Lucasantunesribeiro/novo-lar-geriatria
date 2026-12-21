@@ -209,9 +209,9 @@ export default async function CuidadosDemenciaPage() {
                   Na Novo Lar, não cuidamos apenas do residente — cuidamos também de quem o ama.
                 </p>
                 <p className="text-base leading-relaxed text-gray-700">
-                  Oferecemos comunicação transparente, visitas diárias liberadas, orientações
-                  regulares sobre a evolução da doença e canais diretos de contato com nossa equipe
-                  para qualquer necessidade.
+                  Oferecemos comunicação transparente, orientações regulares sobre a evolução da
+                  doença e canais diretos de contato com nossa equipe para qualquer necessidade.
+                  Visitas das 8h30 às 18h.
                 </p>
               </div>
               <div>

@@ -135,7 +135,7 @@ export const homeUnidades = defineType({
       group: 'conteudo',
       title: 'Selo sobre a foto',
       type: 'string',
-      description: 'Vazio = "Visitas Diárias".',
+      description: 'Vazio = "Visitas das 8h30 às 18h".',
     }),
     defineField({
       name: 'rotuloAgendar',

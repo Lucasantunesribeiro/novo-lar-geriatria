@@ -32,7 +32,7 @@ const DIFERENCIAIS = [
   'Enfermagem 24h em plantão contínuo para monitoramento e cuidados de rotina',
   'Fisioterapia, nutrição, terapia ocupacional e psicologia na própria unidade',
   'Equipe treinada para demências, Alzheimer, Parkinson e alta dependência funcional',
-  'Visitação aberta — famílias de Canoas podem visitar sempre que quiserem',
+  'Visitas das 8h30 às 18h',
   'Comunicação transparente e regular com os responsáveis legais',
 ]
 
@@ -175,7 +175,7 @@ export default async function CanoasPage() {
                 3 unidades em Porto Alegre
               </h2>
               <p className="mx-auto mt-3 max-w-xl text-base text-gray-600">
-                Todas com o mesmo padrão de cuidado, equipe multidisciplinar 24h e visitação aberta.
+                Todas com o mesmo padrão de cuidado e equipe multidisciplinar 24h. Visitas das 8h30 às 18h.
               </p>
             </div>
             <div className="grid gap-4 sm:grid-cols-3">

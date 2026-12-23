@@ -71,7 +71,7 @@ export default function TestimonialsSection({
   // Numeros reais do Google. O rotulo do Studio, se existir, continua mandando
   // — mas o padrao deixou de ser um "26" escrito no codigo.
   const nota = typeof notaMedia === 'number' && notaMedia > 0 ? notaMedia : 5
-  const contagem = rotuloAvaliacoes || rotuloContagem || '· avaliações no Google'
+  const contagem = rotuloAvaliacoes || rotuloContagem || "no Google na unidade Passo d'Areia"
 
   return (
     <section className="w-full bg-[#F9FAFB] py-16 lg:py-20">

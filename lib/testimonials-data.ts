@@ -8,7 +8,7 @@ export type Testimonial = {
   foraDoSite?: true
 }
 
-// 26 avaliações reais do Google — Novo Lar Geriatria (5,0 estrelas)
+// 26 avaliações reais do Google — Novo Lar Geriatria (a nota 5,0 é da unidade Passo d'Areia)
 const TODAS_AS_AVALIACOES: Testimonial[] = [
   {
     id: '1',

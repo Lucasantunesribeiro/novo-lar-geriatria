@@ -111,7 +111,7 @@ export default function ReviewsCarousel({
                 */}
                 {dados.source === 'google' && dados.totalReviews
                   ? `em ${dados.totalReviews} avaliações no Google`
-                  : 'nas avaliações do Google'}
+                  : "no Google na unidade Passo d'Areia"}
               </span>
             </div>
           ) : null}

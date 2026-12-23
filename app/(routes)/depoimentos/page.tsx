@@ -151,9 +151,9 @@ function LegacyTestimonialsPage({
               {[...Array(5)].map((_, i) => (
                 <Star key={i} size={32} className="text-[#D4A853] fill-[#D4A853]" />
               ))}
-              <span className="ml-3 text-2xl font-bold">5.0</span>
+              <span className="ml-3 text-2xl font-bold">5,0</span>
             </div>
-            <p className="mt-2 text-white/80">Avaliação média de nossos residentes e familiares</p>
+            <p className="mt-2 text-white/80">no Google na unidade Passo d&apos;Areia</p>
           </div>
         </div>
       </section>

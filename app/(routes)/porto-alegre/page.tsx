@@ -135,7 +135,7 @@ export default async function PortoAlegreePage() {
                   { value: '30+', label: 'anos de experiência' },
                   { value: '3', label: 'unidades em Porto Alegre' },
                   { value: '24h', label: 'por dia, com equipe técnica' },
-                  { value: '5,0', label: 'estrelas no Google' },
+                  { value: '5,0', label: "no Google na unidade Passo d'Areia" },
                 ].map((item) => (
                   <div
                     key={item.label}

@@ -30,7 +30,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerptHtml:
       'O inverno exige <strong>monitoramento constante da saúde do idoso</strong>, garantindo ambientes aquecidos, <strong>hidratação adequada</strong> e <strong>imunização em dia</strong>.',
     date: '2025-01-20',
-    author: 'Dra. Maria Santos',
+    author: 'Equipe Novo Lar',
     readTime: '5 min',
     featured: true,
     image: {
@@ -73,7 +73,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerptHtml:
       'Planos alimentares <strong>individualizados</strong>, com <strong>supervisão constante</strong>, garantem energia, imunidade e prazer à mesa para cada residente.',
     date: '2025-01-15',
-    author: 'Nutricionista Ana Costa',
+    author: 'Equipe Novo Lar',
     readTime: '6 min',
     featured: true,
     image: {
@@ -116,7 +116,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerptHtml:
       'Rotinas de exercícios monitoradas <strong>fortalecem músculos, equilíbrio e autoestima</strong>, prevenindo quedas e isolamento social.',
     date: '2025-01-10',
-    author: 'Fisioterapeuta Carlos Silva',
+    author: 'Equipe Novo Lar',
     readTime: '5 min',
     featured: false,
     image: {
@@ -134,7 +134,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Planos incluem <strong>fisioterapia individual, exercícios respiratórios</strong> e caminhadas assistidas, sempre adaptadas à avaliação clínica.',
+        text: 'A rotina pode ter <strong>exercícios respiratórios</strong>, caminhadas assistidas e <strong>fisioterapia conforme a necessidade do residente</strong>, sempre de acordo com a avaliação clínica.',
       },
       {
         type: 'heading',
@@ -159,7 +159,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerptHtml:
       'O cuidado emocional constante <strong>previne depressão, ansiedade</strong> e fortalece laços familiares durante o envelhecimento.',
     date: '2025-01-05',
-    author: 'Psicóloga Patricia Lima',
+    author: 'Equipe Novo Lar',
     readTime: '7 min',
     featured: false,
     image: {
@@ -245,7 +245,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerptHtml:
       'Jogos, artes e tecnologia assistiva preservam <strong>memória, atenção e alegria</strong> ao estimular conexões neurais diariamente.',
     date: '2024-12-20',
-    author: 'Terapeuta Ocupacional João Oliveira',
+    author: 'Equipe Novo Lar',
     readTime: '6 min',
     featured: false,
     image: {
@@ -378,7 +378,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'heading', text: '3. Plano de cuidados individualizado' },
       { type: 'paragraph', text: 'Cada residente deve ter um plano próprio. Desconfie de instituições que oferecem apenas cuidado genérico, sem avaliação inicial e metas individuais.' },
       { type: 'heading', text: '4. Política de visitas' },
-      { type: 'paragraph', text: 'Visitas livres são sinal de transparência. Estabelecimentos que restringem visitas sem justificativa clínica merecem atenção.' },
+      { type: 'paragraph', text: 'Horário de visitas claro é sinal de transparência. Estabelecimentos que restringem visitas sem justificativa clínica merecem atenção.' },
       { type: 'paragraph', text: 'Na Novo Lar Geriatria, oferecemos visita guiada gratuita e avaliação inicial sem compromisso. Você pode conhecer o espaço, a equipe e a rotina antes de qualquer decisão.' },
     ],
   },
@@ -448,12 +448,12 @@ export const BLOG_POSTS: BlogPost[] = [
     content: [
       { type: 'paragraph', text: 'O Parkinson é uma doença neurodegenerativa que afeta o movimento, o equilíbrio e, ao longo do tempo, a deglutição e a fala. O cuidado especializado reduz complicações e preserva qualidade de vida.' },
       { type: 'heading', text: 'Fisioterapia: o pilar central' },
-      { type: 'paragraph', text: '<strong>Fisioterapia diária</strong>, com foco em marcha, equilíbrio e treino de força, é fundamental para retardar a progressão da dependência motora no Parkinson.' },
+      { type: 'paragraph', text: '<strong>Fisioterapia</strong>, com foco em marcha, equilíbrio e treino de força, é fundamental para retardar a progressão da dependência motora no Parkinson.' },
       { type: 'heading', text: 'Fonoaudiologia e deglutição' },
       { type: 'paragraph', text: 'A <strong>disfagia</strong> (dificuldade de engolir) é uma complicação frequente no Parkinson avançado. Acompanhamento fonoaudiológico previne pneumonias aspirativas e adapta texturas alimentares.' },
       { type: 'heading', text: 'Ambiente e prevenção de quedas' },
       { type: 'paragraph', text: 'Pisos antiderrapantes, barras de apoio, iluminação adequada e ausência de obstáculos são essenciais. Quedas são a principal complicação que acelera a dependência no Parkinson.' },
-      { type: 'paragraph', text: 'Na Novo Lar Geriatria, o plano de cuidados de cada residente com Parkinson inclui avaliação fisioterapêutica semanal, acompanhamento fonoaudiológico e ambiente totalmente adaptado.' },
+      { type: 'paragraph', text: 'Na Novo Lar Geriatria, quem tem Parkinson conta com plano de cuidados individual e ambiente totalmente adaptado, com fisioterapia e fonoaudiologia conforme a necessidade do residente.' },
     ],
   },
   {
@@ -524,7 +524,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'heading', text: 'Quando a hospedagem temporária faz sentido?' },
       { type: 'paragraph', text: 'Viagem de férias da família, pós-alta hospitalar sem suporte domiciliar suficiente, <strong>respiro do cuidador principal</strong> ou adaptação gradual ao ambiente de longa permanência.' },
       { type: 'heading', text: 'O que está incluso?' },
-      { type: 'paragraph', text: 'Na Novo Lar, a hospedagem temporária inclui os mesmos cuidados da residência permanente: enfermagem 24h, alimentação, atividades, fisioterapia e acompanhamento médico quando necessário.' },
+      { type: 'paragraph', text: 'Na Novo Lar, a hospedagem temporária inclui os mesmos cuidados da residência permanente: enfermagem 24h, alimentação, atividades e acompanhamento médico quando necessário. A fisioterapia é conforme a necessidade do residente.' },
       { type: 'heading', text: 'Como funciona a adaptação?' },
       { type: 'paragraph', text: 'A equipe faz uma avaliação prévia do idoso, monta um plano de cuidados específico para o período e mantém comunicação regular com a família durante toda a estadia.' },
       { type: 'paragraph', text: 'Para saber sobre disponibilidade e valores da hospedagem temporária em nossas unidades, entre em contato com a equipe Novo Lar.' },

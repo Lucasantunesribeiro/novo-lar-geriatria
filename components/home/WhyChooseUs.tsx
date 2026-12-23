@@ -35,8 +35,8 @@ export default function WhyChooseUs({
       height: 59
     },
     { 
-      title: 'Equipe multidisciplinar 24h', 
-      description: 'Enfermagem e cuidadores 24 horas, com médicos e terapeutas em escala', 
+      title: 'Equipe técnica 24h por dia', 
+      description: 'Enfermagem e cuidadores, com acompanhamento semanal de médico geriatra e terapeutas', 
       icon: '/icons/hero-page/horario.png',
       width: 70,
       height: 59

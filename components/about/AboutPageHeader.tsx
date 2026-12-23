@@ -337,7 +337,7 @@ export default function AboutPageHeader() {
                   color: '#364153',
                 }}
               >
-                (51) 3376-9462
+                (51) 3376.9462
               </span>
             </Link>
 

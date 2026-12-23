@@ -238,6 +238,10 @@ export default function FooterLight({
             {mostrarAno ? <>&copy; {new Date().getFullYear()} </> : null}
             {textoFinal}
           </p>
+          {/* Razão social fixa, fora do campo de copyright do painel. */}
+          <p className="mt-1 text-center text-sm text-slate-500">
+            Novo Lar - Hospedagem Assistida e Geriatria Ltda
+          </p>
         </div>
       </div>
     </footer>

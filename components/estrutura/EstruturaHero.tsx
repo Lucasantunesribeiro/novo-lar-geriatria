@@ -188,7 +188,7 @@ export default function EstruturaHero() {
                     color: '#FFFFFF',
                   }}
                 >
-                  Enfermagem e médico 24h
+                  Equipe técnica 24h por dia
                 </span>
               </Link>
 

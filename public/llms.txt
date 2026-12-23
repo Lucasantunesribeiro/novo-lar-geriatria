@@ -6,13 +6,13 @@ Os dados abaixo são os mesmos publicados nas páginas do site. Valores de mensa
 
 ## Unidades
 
-- [Moinhos de Vento · Rua Luciana de Abreu, 151](https://geriatrianovolar.com.br/unidade-luciana-de-abreu): Rua Luciana de Abreu, 151 - Moinhos de Vento, Porto Alegre - RS, CEP 90570-060. Telefone (51) 2797-0901.
-- [Moinhos de Vento · Rua Barão de Santo Ângelo, 406](https://geriatrianovolar.com.br/unidade-barao-sto-angelo): Rua Barão de Santo Ângelo, 406 - Moinhos de Vento, Porto Alegre - RS, CEP 90570-090. Telefone (51) 2797-0901.
-- [Passo d'Areia · Rua Brigadeiro Oliveira Neri, 175](https://geriatrianovolar.com.br/unidade-novo-lar-geriatria): Rua Brigadeiro Oliveira Neri, 175 - Passo d'Areia, Porto Alegre - RS, CEP 91340-260. Telefone (51) 3376-9462.
+- [Moinhos de Vento · Rua Luciana de Abreu, 151](https://geriatrianovolar.com.br/unidade-luciana-de-abreu): Rua Luciana de Abreu, 151 - Moinhos de Vento, Porto Alegre - RS, CEP 90570-060. Telefone (51) 2797.0901.
+- [Moinhos de Vento · Rua Barão de Santo Ângelo, 406](https://geriatrianovolar.com.br/unidade-barao-sto-angelo): Rua Barão de Santo Ângelo, 406 - Moinhos de Vento, Porto Alegre - RS, CEP 90570-090. Telefone (51) 2797.0901.
+- [Passo d'Areia · Rua Brigadeiro Oliveira Neri, 175](https://geriatrianovolar.com.br/unidade-novo-lar-geriatria): Rua Brigadeiro Oliveira Neri, 175 - Passo d'Areia, Porto Alegre - RS, CEP 91340-260. Telefone (51) 3376.9462.
 
 ## Contato
 
-- Central: (51) 3376-9462
+- Central: (51) 3376.9462
 - WhatsApp: (51) 92001-1523
 - E-mail: contato@novolargeriatria.com.br
 - [Página de contato](https://geriatrianovolar.com.br/contato)
@@ -20,7 +20,7 @@ Os dados abaixo são os mesmos publicados nas páginas do site. Valores de mensa
 ## Serviços
 
 - [Hospedagem assistida 24h](https://geriatrianovolar.com.br/servicos/hospedagem-assistida-24h)
-- [Enfermagem e médico 24h](https://geriatrianovolar.com.br/servicos/enfermagem-medico-24h)
+- [Equipe técnica 24h por dia](https://geriatrianovolar.com.br/servicos/enfermagem-medico-24h)
 - [Nutrição individualizada](https://geriatrianovolar.com.br/servicos/nutricao-individualizada)
 - [Terapia ocupacional](https://geriatrianovolar.com.br/servicos/terapia-ocupacional)
 - [Musicoterapia e socialização](https://geriatrianovolar.com.br/servicos/musicoterapia-socializacao)

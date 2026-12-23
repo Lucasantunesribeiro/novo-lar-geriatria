@@ -20,7 +20,7 @@ const ITENS_PADRAO = [
   { icon: Bath, title: 'Banheiros adaptados e seguros' },
   { icon: Armchair, title: 'Salas de convivência confortáveis' },
   { icon: Utensils, title: 'Refeitórios climatizados' },
-  { icon: BedDouble, title: 'Quartos individuais e compartilhados' },
+  { icon: BedDouble, title: 'Quartos privativos e semiprivativos' },
 ]
 
 interface EstruturaConfortoDetalheProps {

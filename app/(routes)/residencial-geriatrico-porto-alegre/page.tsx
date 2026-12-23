@@ -15,10 +15,10 @@ export async function generateMetadata(): Promise<Metadata> {
   const seo = page?.seo
   return {
     title: seo?.title || 'Residencial Geriátrico em Porto Alegre | Novo Lar Geriatria',
-    description: seo?.description || 'Residencial geriátrico em Porto Alegre com equipe clínica completa: médico geriatra, enfermagem 24h, fisioterapia, nutrição e terapia ocupacional.',
+    description: seo?.description || 'Residencial geriátrico em Porto Alegre com equipe clínica completa: médico geriatra, enfermagem 24h, nutrição, terapia ocupacional e fisioterapia conforme a necessidade.',
     openGraph: {
       title: seo?.title || 'Residencial Geriátrico em Porto Alegre | Novo Lar Geriatria',
-      description: seo?.description || 'Atendimento clínico especializado em residencial geriátrico de Porto Alegre. Médico geriatra, equipe multidisciplinar 24h e protocolos individualizados.',
+      description: seo?.description || 'Atendimento clínico especializado em residencial geriátrico de Porto Alegre. Médico geriatra, equipe técnica 24h por dia e protocolos individualizados.',
       url: `${BASE_URL}/residencial-geriatrico-porto-alegre`,
       type: 'website',
       ...(seo?.ogImage?.url && { images: [{ url: seo.ogImage.url }] }),
@@ -38,7 +38,7 @@ const PERFIS_ATENDIDOS = [
   },
   {
     perfil: 'Idosos em recuperação pós-hospitalar',
-    desc: 'Período de convalescença após cirurgias ou internações, com fisioterapia intensiva, reabilitação e acompanhamento médico.',
+    desc: 'Período de convalescença após cirurgias ou internações, com fisioterapia conforme a necessidade, reabilitação e acompanhamento médico.',
   },
   {
     perfil: 'Idosos com dependência parcial',
@@ -47,12 +47,12 @@ const PERFIS_ATENDIDOS = [
 ]
 
 const EQUIPE = [
-  { cargo: 'Médico Geriatra', desc: 'Avaliações periódicas, ajuste de prescrições e acompanhamento clínico contínuo.' },
+  { cargo: 'Médico Geriatra', desc: 'Acompanhamento semanal, com avaliações, ajuste de prescrições e evolução clínica de cada residente.' },
   { cargo: 'Enfermagem 24h', desc: 'Técnicos de enfermagem em plantão contínuo para monitoramento e cuidados de rotina.' },
-  { cargo: 'Fisioterapeuta', desc: 'Sessões individuais e em grupo para reabilitação, prevenção de quedas e mobilidade.' },
+  { cargo: 'Fisioterapeuta', desc: 'Atendimento conforme a necessidade do residente, para reabilitação, prevenção de quedas e mobilidade.' },
   { cargo: 'Nutricionista', desc: 'Plano alimentar individualizado com 6 refeições diárias adaptadas às condições clínicas.' },
   { cargo: 'Terapeuta Ocupacional', desc: 'Estimulação cognitiva, preservação da autonomia funcional e adaptações ao ambiente.' },
-  { cargo: 'Psicólogo', desc: 'Suporte emocional ao residente e orientação às famílias durante todas as fases.' },
+  { cargo: 'Psicólogo', desc: 'Suporte emocional ao residente e orientação às famílias, conforme a necessidade.' },
 ]
 
 export default async function ResidencialGeriatricoPage() {
@@ -70,7 +70,7 @@ export default async function ResidencialGeriatricoPage() {
       />
       <ServiceSchema
         name="Residencial Geriátrico em Porto Alegre"
-        description="Atendimento clínico especializado em residencial geriátrico em Porto Alegre com médico geriatra, enfermagem 24h, fisioterapia, nutrição e terapia ocupacional."
+        description="Atendimento clínico especializado em residencial geriátrico em Porto Alegre com médico geriatra, enfermagem 24h, nutrição, terapia ocupacional e fisioterapia conforme a necessidade do residente."
         url={`${BASE_URL}/residencial-geriatrico-porto-alegre`}
         areaServed="Porto Alegre"
       />
@@ -88,7 +88,7 @@ export default async function ResidencialGeriatricoPage() {
             <p className="mt-4 max-w-2xl text-lg text-white/85 leading-relaxed">
               A Novo Lar Geriatria é um residencial geriátrico especializado em Porto Alegre que combina
               a qualidade de vida de uma residência com a assistência clínica de uma instituição de saúde —
-              médico geriatra, equipe multidisciplinar 24h e protocolos individualizados para cada residente.
+              médico geriatra, equipe técnica 24h por dia e protocolos individualizados para cada residente.
             </p>
             <div className="mt-6 h-px w-24 bg-[#D4A853]" />
             <nav aria-label="Breadcrumb" className="mt-4">
@@ -160,7 +160,7 @@ export default async function ResidencialGeriatricoPage() {
               </div>
               <p className="mb-2 text-xs font-bold uppercase tracking-widest text-[#D4A853]">Equipe clínica</p>
               <h2 className="text-3xl font-bold text-[#2C3E6B]">
-                Profissionais presentes 24 horas por dia
+                Equipe técnica 24h por dia
               </h2>
               <p className="mx-auto mt-3 max-w-xl text-base text-gray-600">
                 Cada especialidade atua de forma integrada, com comunicação constante sobre
@@ -194,7 +194,7 @@ export default async function ResidencialGeriatricoPage() {
                     'Ambiente de moradia, não hospitalar',
                     'Rotina personalizada e familiar',
                     'Convivência social e atividades diárias',
-                    'Visitação aberta e livre',
+                    'Visitas todos os dias, das 9h às 18h',
                     'Cuidado contínuo de longa duração',
                     'Foco em qualidade de vida e autonomia',
                   ].map((item, i) => (
@@ -210,7 +210,6 @@ export default async function ResidencialGeriatricoPage() {
                     'Ambiente clínico e impessoal',
                     'Rotina hospitalar padronizada',
                     'Isolamento social frequente',
-                    'Visitas restritas por horário',
                     'Foco em tratamento agudo',
                     'Não indicado para permanência longa',
                   ].map((item, i) => (

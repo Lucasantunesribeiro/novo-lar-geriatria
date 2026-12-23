@@ -329,10 +329,11 @@ export function ArticleSchema({
     url,
     datePublished,
     dateModified: dateModified || datePublished,
-    author: {
-      '@type': 'Person',
-      name: author,
-    },
+    // "Equipe Novo Lar" é a empresa, não uma pessoa.
+    author:
+      author === 'Equipe Novo Lar'
+        ? { '@type': 'Organization', name: author, url: baseUrl }
+        : { '@type': 'Person', name: author },
     publisher: {
       '@type': 'Organization',
       name: 'Novo Lar Geriatria',

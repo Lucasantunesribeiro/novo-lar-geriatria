@@ -30,7 +30,7 @@ const UNIDADES_PADRAO: Required<Omit<Unidade, 'imagem'>>[] = [
     endereco: 'Rua Luciana de Abreu, 151 · Porto Alegre - RS',
     destaques: [
       'Ambiente arborizado e acolhedor',
-      'Suítes individuais e duplas',
+      'Quartos privativos e semiprivativos',
       'Próximo aos serviços do bairro Moinhos',
     ],
     href: '/unidade-luciana-de-abreu',

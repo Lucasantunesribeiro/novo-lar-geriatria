@@ -4,12 +4,16 @@ export type Testimonial = {
   text: string
   rating: 5
   source: 'google'
+  /** Fica guardada aqui, mas não aparece no site. */
+  foraDoSite?: true
 }
 
-// 26 avaliações reais do Google — Novo Lar Geriatria (5,0 estrelas)
-export const TESTIMONIALS: Testimonial[] = [
+// 26 avaliações reais do Google — Novo Lar Geriatria (a nota 5,0 é da unidade Passo d'Areia)
+const TODAS_AS_AVALIACOES: Testimonial[] = [
   {
     id: '1',
+    // Fala em visitação sem horário, e as visitas são das 9h às 18h.
+    foraDoSite: true,
     author: 'Viviane Leal',
     rating: 5,
     source: 'google',
@@ -156,6 +160,8 @@ export const TESTIMONIALS: Testimonial[] = [
     text: 'Ambiente limpo e organizado.',
   },
 ]
+
+export const TESTIMONIALS = TODAS_AS_AVALIACOES.filter((t) => !t.foraDoSite)
 
 // Seleciona os mais substantivos para o carrossel da homepage
 export const FEATURED_TESTIMONIALS = TESTIMONIALS.filter((t) => t.text.length > 80)

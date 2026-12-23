@@ -15,10 +15,10 @@ export async function generateMetadata(): Promise<Metadata> {
   const seo = page?.seo
   return {
     title: seo?.title || 'Casa de Repouso para Idosos de São Leopoldo — Residencial em Porto Alegre | Novo Lar',
-    description: seo?.description || 'Família em São Leopoldo buscando casa de repouso? A Novo Lar Geriatria fica em Porto Alegre, a 35–45 minutos pela BR-116. 3 unidades com médico geriatra e equipe 24h.',
+    description: seo?.description || 'Família em São Leopoldo buscando casa de repouso? A Novo Lar Geriatria fica em Porto Alegre, a 35–45 minutos pela BR-116. 3 unidades com médico geriatra e equipe técnica 24h por dia.',
     openGraph: {
       title: seo?.title || 'Casa de Repouso para Famílias de São Leopoldo | Novo Lar Geriatria — Porto Alegre',
-      description: seo?.description || 'Residencial geriátrico em Porto Alegre para famílias de São Leopoldo. Cuidados especializados 24h, médico geriatra e visitação aberta.',
+      description: seo?.description || 'Residencial geriátrico em Porto Alegre para famílias de São Leopoldo. Cuidados especializados 24h e médico geriatra. Visitas todos os dias, das 9h às 18h.',
       url: `${BASE_URL}/sao-leopoldo`,
       type: 'website',
       ...(seo?.ogImage?.url && { images: [{ url: seo.ogImage.url }] }),
@@ -38,7 +38,7 @@ const PERFIS = [
   },
   {
     perfil: 'Idosos em recuperação pós-hospitalar',
-    desc: 'Após cirurgias ou internações, a Novo Lar oferece fisioterapia, reabilitação e acompanhamento médico para uma recuperação segura.',
+    desc: 'Após cirurgias ou internações, a Novo Lar oferece reabilitação e acompanhamento médico para uma recuperação segura, com fisioterapia conforme a necessidade do residente.',
   },
   {
     perfil: 'Idosos com dependência parcial',
@@ -61,7 +61,7 @@ export default async function SaoLeopoldoPage() {
       />
       <ServiceSchema
         name="Casa de Repouso para idosos de São Leopoldo em Porto Alegre"
-        description="Residencial geriátrico em Porto Alegre para famílias de São Leopoldo, com equipe multidisciplinar 24h e médico geriatra."
+        description="Residencial geriátrico em Porto Alegre para famílias de São Leopoldo, com equipe técnica 24h por dia e médico geriatra."
         url={`${BASE_URL}/sao-leopoldo`}
         areaServed="São Leopoldo e Grande Porto Alegre"
       />

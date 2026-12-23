@@ -106,7 +106,7 @@ export function avaliacoesDoArquivo(): ResumoAvaliacoes {
     notaMedia: 5,
     total: avaliacoes.length,
     origem: 'arquivo',
-    rotuloContagem: '· avaliações no Google',
+    rotuloContagem: "no Google na unidade Passo d'Areia",
   }
 }
 

@@ -32,7 +32,6 @@ export async function getUnitBySlug(slug: string) {
     coordinates,
     googlePlaceId,
     status,
-    capacity,
     "featuredImage": featuredImage{
       asset->{
         _id,

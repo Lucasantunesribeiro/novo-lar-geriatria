@@ -15,10 +15,10 @@ export async function generateMetadata(): Promise<Metadata> {
   const seo = page?.seo
   return {
     title: seo?.title || 'ILPI em Porto Alegre — Instituição de Longa Permanência para Idosos | Novo Lar',
-    description: seo?.description || 'Procurando uma ILPI em Porto Alegre? A Novo Lar Geriatria é uma Instituição de Longa Permanência para Idosos com 30 anos de experiência, 3 unidades e equipe multidisciplinar 24h.',
+    description: seo?.description || 'Procurando uma ILPI em Porto Alegre? A Novo Lar Geriatria é uma Instituição de Longa Permanência para Idosos com 30 anos de experiência, 3 unidades e equipe técnica 24h por dia.',
     openGraph: {
       title: seo?.title || 'ILPI em Porto Alegre | Novo Lar Geriatria',
-      description: seo?.description || 'Instituição de Longa Permanência para Idosos (ILPI) em Porto Alegre com equipe multidisciplinar 24h, 3 unidades e mais de 30 anos de experiência.',
+      description: seo?.description || 'Instituição de Longa Permanência para Idosos (ILPI) em Porto Alegre com equipe técnica 24h por dia, 3 unidades e mais de 30 anos de experiência.',
       url: `${BASE_URL}/ilpi-porto-alegre`,
       type: 'website',
       ...(seo?.ogImage?.url && { images: [{ url: seo.ogImage.url }] }),
@@ -85,8 +85,8 @@ export default async function IlpiPortoAlegreePage() {
             </h1>
             <p className="mt-4 max-w-2xl text-lg text-white/85 leading-relaxed">
               A Novo Lar Geriatria é uma Instituição de Longa Permanência para Idosos (ILPI) com
-              mais de 30 anos de funcionamento regular em Porto Alegre, com 3 unidades registradas
-              e equipe multidisciplinar presente 24 horas.
+              mais de 30 anos de funcionamento regular em Porto Alegre, com 3 unidades registradas,
+              equipe técnica 24h por dia e equipe multidisciplinar.
             </p>
             <div className="mt-6 h-px w-24 bg-[#D4A853]" />
             <nav aria-label="Breadcrumb" className="mt-4">
@@ -163,7 +163,7 @@ export default async function IlpiPortoAlegreePage() {
               {[
                 { value: '1994', label: 'Ano de fundação', desc: 'Mais de 30 anos de operação regular em Porto Alegre' },
                 { value: '3', label: 'Unidades registradas', desc: 'Em Moinhos de Vento e Passo d\'Areia' },
-                { value: '24h', label: 'Equipe presente', desc: 'Médico geriatra, enfermagem e equipe de apoio' },
+                { value: '24h', label: 'por dia, com equipe técnica', desc: 'Enfermagem e equipe de apoio, com acompanhamento semanal de médico geriatra' },
               ].map((item) => (
                 <div key={item.label} className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
                   <p className="text-3xl font-bold text-[#2C3E6B]">{item.value}</p>

@@ -33,7 +33,7 @@ export default function AboutExperienceSection({
 }: AboutExperienceSectionProps = {}) {
   const cardsPadrao = [
     { title: 'Cuidado humanizado', desc: 'Atenção individual e respeito à história de cada residente' },
-    { title: 'Equipe multidisciplinar 24h', desc: 'Enfermagem e cuidadores 24 horas, com médicos e terapeutas em escala' },
+    { title: 'Equipe técnica 24h por dia', desc: 'Enfermagem e cuidadores, com acompanhamento semanal de médico geriatra e terapeutas' },
     { title: 'Estrutura acolhedora e segura', desc: 'Ambientes adaptados, confortáveis e acessíveis' },
     { title: 'Rotina ativa e terapêutica', desc: 'Estímulo físico, cognitivo e emocional' },
     { title: 'Alimentação saudável e balanceada', desc: 'Planos nutricionais individualizados' },
@@ -57,12 +57,15 @@ export default function AboutExperienceSection({
         <div className="flex flex-col items-center justify-center gap-6 text-center w-full max-w-[1156px] mx-auto">
           {/* Stars */}
           {mostrarEstrelas && (
-          <div className="flex justify-center items-center gap-2 w-full mx-auto">
-            {[...Array(5)].map((_, i) => (
-              <svg key={i} width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M18 0L21.96 12.6H35.28L24.48 20.52L28.44 32.76L18 25.2L7.56 32.76L11.52 20.52L0.72 12.6H14.04L18 0Z" fill="#FFC800"/>
-              </svg>
-            ))}
+          <div className="flex flex-col items-center gap-3 w-full mx-auto">
+            <div className="flex justify-center items-center gap-2 w-full mx-auto">
+              {[...Array(5)].map((_, i) => (
+                <svg key={i} width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 0L21.96 12.6H35.28L24.48 20.52L28.44 32.76L18 25.2L7.56 32.76L11.52 20.52L0.72 12.6H14.04L18 0Z" fill="#FFC800"/>
+                </svg>
+              ))}
+            </div>
+            <p className="m-0 text-base font-semibold text-[#2C3E6B]">5,0 no Google na unidade Passo d&apos;Areia</p>
           </div>
           )}
 

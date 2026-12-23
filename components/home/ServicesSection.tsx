@@ -26,7 +26,7 @@ const SERVICES = [
   {
     title: 'Fisioterapia e Reabilitação',
     description:
-      'Sessões de fisioterapia personalizadas focadas em manter e recuperar a mobilidade, equilíbrio e independência funcional dos residentes.',
+      'Sessões de fisioterapia conforme a necessidade do residente, focadas em manter e recuperar a mobilidade, equilíbrio e independência funcional.',
     benefits: [
       'Manutenção da mobilidade e independência',
       'Prevenção de quedas e lesões',
@@ -49,16 +49,16 @@ const SERVICES = [
       'Cardápios balanceados e personalizados elaborados por nutricionistas, respeitando restrições alimentares e preferências individuais.',
     benefits: [
       'Dietas personalizadas e balanceadas',
-      'Acompanhamento nutricional constante',
+      'Acompanhamento nutricional semanal',
       'Respeito às restrições e preferências',
     ],
   },
   {
     title: 'Acompanhamento Médico',
     description:
-      'Consultas regulares com médicos geriatras e especialistas, garantindo acompanhamento integral da saúde de cada residente.',
+      'Acompanhamento semanal com médico geriatra, integrado aos especialistas da família, para o cuidado integral da saúde de cada residente.',
     benefits: [
-      'Consultas médicas regulares',
+      'Acompanhamento semanal do geriatra',
       'Acompanhamento de condições crônicas',
       'Integração com especialistas quando necessário',
     ],

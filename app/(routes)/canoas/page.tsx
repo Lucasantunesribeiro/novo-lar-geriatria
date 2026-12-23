@@ -15,7 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const seo = page?.seo
   return {
     title: seo?.title || 'Casa de Repouso para Idosos de Canoas — Residencial em Porto Alegre | Novo Lar',
-    description: seo?.description || 'Família em Canoas buscando casa de repouso? A Novo Lar Geriatria fica em Porto Alegre, a 20–30 minutos de Canoas. 3 unidades com equipe 24h e médico geriatra.',
+    description: seo?.description || 'Família em Canoas buscando casa de repouso? A Novo Lar Geriatria fica em Porto Alegre, a 20–30 minutos de Canoas. 3 unidades com equipe técnica 24h por dia e médico geriatra.',
     openGraph: {
       title: seo?.title || 'Casa de Repouso para Famílias de Canoas | Novo Lar Geriatria — Porto Alegre',
       description: seo?.description || 'Residencial geriátrico em Porto Alegre, a 20–30 minutos de Canoas. Cuidados especializados 24h para idosos de toda a Grande Porto Alegre.',
@@ -30,9 +30,9 @@ export async function generateMetadata(): Promise<Metadata> {
 const DIFERENCIAIS = [
   'Médico geriatra com avaliações periódicas e acompanhamento clínico individualizado',
   'Enfermagem 24h em plantão contínuo para monitoramento e cuidados de rotina',
-  'Fisioterapia, nutrição, terapia ocupacional e psicologia na própria unidade',
+  'Nutrição e terapia ocupacional toda semana; fisioterapia e psicologia conforme a necessidade',
   'Equipe treinada para demências, Alzheimer, Parkinson e alta dependência funcional',
-  'Visitação aberta — famílias de Canoas podem visitar sempre que quiserem',
+  'Visitas todos os dias, das 9h às 18h',
   'Comunicação transparente e regular com os responsáveis legais',
 ]
 
@@ -51,7 +51,7 @@ export default async function CanoasPage() {
       />
       <ServiceSchema
         name="Casa de Repouso para idosos de Canoas em Porto Alegre"
-        description="Residencial geriátrico em Porto Alegre, próximo a Canoas, com equipe multidisciplinar 24h e médico geriatra."
+        description="Residencial geriátrico em Porto Alegre, próximo a Canoas, com equipe técnica 24h por dia e médico geriatra."
         url={`${BASE_URL}/canoas`}
         areaServed="Canoas e Grande Porto Alegre"
       />
@@ -175,7 +175,7 @@ export default async function CanoasPage() {
                 3 unidades em Porto Alegre
               </h2>
               <p className="mx-auto mt-3 max-w-xl text-base text-gray-600">
-                Todas com o mesmo padrão de cuidado, equipe multidisciplinar 24h e visitação aberta.
+                Todas com o mesmo padrão de cuidado e equipe técnica 24h por dia. Visitas todos os dias, das 9h às 18h.
               </p>
             </div>
             <div className="grid gap-4 sm:grid-cols-3">

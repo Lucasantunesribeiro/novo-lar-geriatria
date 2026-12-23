@@ -27,10 +27,10 @@ export default function ServiceModalitySection() {
     {
       icon: Heart,
       title: 'Cuidados pós-operatórios e reabilitação',
-      description: 'Ambiente preparado para recuperação com suporte clínico, fisioterapia e nutrição orientada.',
+      description: 'Ambiente preparado para recuperação com suporte clínico, nutrição orientada e fisioterapia conforme a necessidade do residente.',
       benefits: [
         'Supervisão médica',
-        'Fisioterapia especializada',
+        'Fisioterapia conforme a necessidade do residente',
         'Nutrição pós-cirúrgica',
         'Conforto e segurança',
       ],

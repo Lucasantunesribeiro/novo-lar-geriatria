@@ -47,7 +47,7 @@ const UNITS = UNIDADES_DO_SITE.map((unidade) => ({
   phone: unidade.phoneDisplay,
   whatsapp: unidade.whatsapp,
   address: unidade.address,
-  hours: 'Atendimento 24h | Visitas mediante agendamento',
+  hours: 'Atendimento comercial das 9h às 19h, todos os dias | Visitas todos os dias, das 9h às 18h',
 }))
 
 // Schema de validação Zod

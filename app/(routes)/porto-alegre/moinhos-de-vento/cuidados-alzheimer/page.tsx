@@ -59,7 +59,7 @@ const VANTAGENS_BAIRRO = [
   'Proximidade com o Hospital Moinhos de Vento (referência em neurologia no RS) para consultas e emergências',
   'Bairro central com fácil acesso para famílias de qualquer parte de Porto Alegre e da Grande POA',
   'Infraestrutura completa de saúde no entorno: clínicas, laboratórios, farmácias 24h',
-  '2 unidades no mesmo bairro — se uma estiver com capacidade plena, a outra pode estar disponível',
+  '2 unidades no mesmo bairro: se não houver vaga em uma, a outra pode estar disponível',
 ]
 
 export default async function MoinhosAlzheimerPage() {
@@ -215,13 +215,13 @@ export default async function MoinhosAlzheimerPage() {
                   slug: 'moinhos-luciana-de-abreu',
                   title: 'Unidade Luciana de Abreu',
                   address: 'Rua Luciana de Abreu, 151 — Moinhos de Vento, Porto Alegre',
-                  detail: 'Estrutura com quartos individuais e coletivos e sala de convivência ampla para atividades terapêuticas em grupo.',
+                  detail: 'Estrutura com quartos privativos e semiprivativos e sala de convivência ampla para atividades terapêuticas em grupo.',
                 },
                 {
                   slug: 'moinhos-barao-de-santo-angelo',
                   title: 'Unidade Barão de Santo Ângelo',
                   address: 'Rua Barão de Santo Ângelo, 406 — Moinhos de Vento, Porto Alegre',
-                  detail: 'Ambiente acolhedor e acessível, com programação diária de atividades de estimulação cognitiva e equipe multidisciplinar presente 24h.',
+                  detail: 'Ambiente acolhedor e acessível, com programação diária de atividades de estimulação cognitiva e equipe técnica 24h por dia.',
                 },
               ].map((unit) => (
                 <div

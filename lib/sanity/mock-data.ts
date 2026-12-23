@@ -47,14 +47,14 @@ export const mockUnits = [
       }
     ],
     description: 'Unidade localizada no coração do bairro Moinhos de Vento, oferecendo cuidado especializado e ambiente acolhedor.',
-    detailedDescription: 'Nossa unidade em Moinhos de Vento combina localização privilegiada com infraestrutura completa para cuidados geriátricos. Com equipe multidisciplinar disponível 24 horas e ambiente projetado para o conforto e bem-estar dos nossos hóspedes.',
+    detailedDescription: 'Nossa unidade em Moinhos de Vento combina localização privilegiada com infraestrutura completa para cuidados geriátricos. Com equipe técnica 24h por dia, equipe multidisciplinar e ambiente projetado para o conforto e bem-estar dos nossos hóspedes.',
     features: [
-      'Equipe multidisciplinar 24h',
-      'Quartos individuais e compartilhados',
+      'Equipe técnica 24h por dia',
+      'Quartos privativos e semiprivativos',
       'Área de convivência ampla',
       'Áreas de convivência amplas',
       'Alimentação balanceada',
-      'Fisioterapia e terapia ocupacional',
+      'Terapia ocupacional toda semana e fisioterapia conforme a necessidade do residente',
       'Atividades recreativas diárias',
       'Enfermagem especializada'
     ],
@@ -62,15 +62,15 @@ export const mockUnits = [
     faq: [
       {
         question: 'Quais são os horários de visita?',
-        answer: 'As visitas são abertas todos os dias. Combine o melhor horário com a equipe.'
+        answer: 'Visitas todos os dias, das 9h às 18h.'
       },
       {
         question: 'Qual é a formação da equipe?',
-        answer: 'Nossa equipe é composta por médicos geriatras, enfermeiros, técnicos de enfermagem, fisioterapeutas, terapeutas ocupacionais, nutricionistas e cuidadores especializados.'
+        answer: 'Nossa equipe é composta por médicos geriatras, enfermeiros, técnicos de enfermagem, terapeutas ocupacionais, nutricionistas e cuidadores especializados, além de fisioterapeutas conforme a necessidade do residente.'
       }
     ],
     seoTitle: 'Casa de Repouso Moinhos de Vento - Luciana de Abreu | Novo Lar Geriatria',
-    seoDescription: 'Casa de repouso em Moinhos de Vento com equipe multidisciplinar 24h, ambiente acolhedor e cuidado especializado para idosos.',
+    seoDescription: 'Casa de repouso em Moinhos de Vento com equipe técnica 24h por dia, ambiente acolhedor e cuidado especializado para idosos.',
     seoKeywords: ['casa de repouso moinhos de vento', 'residencial para idosos porto alegre', 'cuidados geriátricos']
   },
   {
@@ -116,15 +116,15 @@ export const mockUnits = [
       'Quartos confortáveis',
       'Área de lazer',
       'Alimentação personalizada',
-      'Fisioterapia',
+      'Fisioterapia conforme a necessidade do residente',
       'Atividades terapêuticas',
-      'Monitoramento médico constante'
+      'Acompanhamento médico e equipe técnica 24h por dia'
     ],
     hours: 'Equipe 24h · Atendimento comercial 9h às 19h',
     faq: [
       {
         question: 'A unidade aceita convênios?',
-        answer: 'Trabalhamos com planos particulares. Entre em contato para mais informações sobre valores e formas de pagamento.'
+        answer: 'O atendimento é somente particular, sem convênio de saúde. Entre em contato para mais informações sobre valores e formas de pagamento.'
       },
       {
         question: 'Como é a alimentação?',
@@ -173,7 +173,7 @@ export const mockUnits = [
     description: "Ampla unidade no Passo d'Areia, com espaços arejados e estrutura completa para cuidados geriátricos especializados.",
     detailedDescription: "Nossa maior unidade, localizada no tradicional bairro Passo d'Areia, oferece amplos espaços de convivência e toda a infraestrutura necessária para proporcionar qualidade de vida e bem-estar aos nossos hóspedes.",
     features: [
-      'Maior capacidade de atendimento',
+      'Quartos privativos e semiprivativos',
       'Amplos espaços de convivência',
       'Áreas de convivência amplas',
       'Equipe multidisciplinar completa',
@@ -213,7 +213,7 @@ export const mockServices = [
     _id: 'mock-service-2',
     title: 'Fisioterapia e Reabilitação',
     slug: { current: 'fisioterapia' },
-    description: 'Sessões de fisioterapia personalizadas para manutenção da mobilidade e qualidade de vida.',
+    description: 'Sessões de fisioterapia conforme a necessidade do residente, para manter a mobilidade e a qualidade de vida.',
     icon: 'activity',
     featured: true,
     category: 'bem-estar',

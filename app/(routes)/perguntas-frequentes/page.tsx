@@ -43,15 +43,15 @@ export async function generateMetadata(): Promise<Metadata> {
 const FAQS = [
   {
     question: 'Como funciona a hospedagem assistida para idosos na Novo Lar?',
-    answer: 'A hospedagem assistida da Novo Lar oferece cuidado integral 24 horas com equipe multidisciplinar incluindo médicos geriatras, enfermeiros, fisioterapeutas, nutricionistas e terapeutas ocupacionais. Oferecemos planos permanentes ou temporários adaptados ao grau de dependência de cada residente, com acompanhamento individualizado e ambiente acolhedor.',
+    answer: 'A hospedagem assistida da Novo Lar oferece cuidado integral com equipe técnica 24h por dia e equipe multidisciplinar com médicos geriatras, enfermeiros, nutricionistas e terapeutas ocupacionais, além de fisioterapeutas conforme a necessidade do residente. Oferecemos planos permanentes ou temporários adaptados ao grau de dependência de cada residente, com acompanhamento individualizado e ambiente acolhedor.',
   },
   {
     question: 'Quais são os diferenciais da Novo Lar Geriatria?',
-    answer: 'Nossos principais diferenciais incluem: mais de 30 anos de experiência, equipe multidisciplinar 24h, três unidades em Porto Alegre (duas em Moinhos de Vento e uma no Passo d\'Areia), estrutura acessível, programação diária de atividades terapêuticas, nutrição individualizada e atendimento humanizado com comunicação transparente com familiares.',
+    answer: 'Nossos principais diferenciais incluem: mais de 30 anos de experiência, equipe técnica 24h por dia, três unidades em Porto Alegre (duas em Moinhos de Vento e uma no Passo d\'Areia), estrutura acessível, programação diária de atividades terapêuticas, nutrição individualizada e atendimento humanizado com comunicação transparente com familiares.',
   },
   {
     question: 'Posso visitar as unidades antes de decidir pela hospedagem?',
-    answer: 'Sim! Incentivamos visitas presenciais para que familiares conheçam nossa estrutura, equipe e rotina de cuidados. Entre em contato pelo telefone (51) 3376.9462 ou WhatsApp para agendar uma visita guiada. As visitas são abertas todos os dias. Combine o melhor horário com a equipe.',
+    answer: 'Sim! Incentivamos visitas presenciais para que familiares conheçam nossa estrutura, equipe e rotina de cuidados. Entre em contato pelo telefone (51) 3376.9462 ou WhatsApp para agendar uma visita guiada. Visitas todos os dias, das 9h às 18h.',
   },
   {
     question: 'Qual é a localização das unidades?',
@@ -59,7 +59,7 @@ const FAQS = [
   },
   {
     question: 'Quais serviços estão inclusos na hospedagem?',
-    answer: 'A hospedagem inclui: acomodação em quarto individual ou compartilhado, seis refeições diárias balanceadas, acompanhamento médico geriatra, enfermagem 24h, administração de medicamentos, fisioterapia, terapia ocupacional, atividades recreativas, lavanderia de roupas pessoais e de cama, higiene pessoal assistida, e monitoramento contínuo da saúde.',
+    answer: 'A hospedagem inclui: acomodação em quarto privativo ou semiprivativo, com ou sem banheiro, seis refeições diárias balanceadas, acompanhamento médico geriatra, enfermagem 24h, administração de medicamentos, terapia ocupacional, atividades recreativas, lavanderia de roupas pessoais e de cama, higiene pessoal assistida, e monitoramento contínuo da saúde. Fisioterapia, psicologia e fonoaudiologia são conforme a necessidade do residente.',
   },
   {
     question: 'Como funciona o acompanhamento médico?',
@@ -71,7 +71,7 @@ const FAQS = [
   },
   {
     question: 'Como funciona a comunicação com a família?',
-    answer: 'Mantemos comunicação transparente através de relatórios diários sobre alimentação, medicação e atividades, comunicação imediata em caso de intercorrências, reuniões periódicas com a equipe para discutir evolução, e canais diretos de contato via telefone e WhatsApp. Visitas são permitidas todos os dias, respeitando o bem-estar do residente.',
+    answer: 'Mantemos comunicação transparente através de relatórios diários sobre alimentação, medicação e atividades, comunicação imediata em caso de intercorrências, reuniões periódicas com a equipe para discutir evolução, e canais diretos de contato via telefone e WhatsApp. Visitas todos os dias, das 9h às 18h.',
   },
   {
     question: 'Qual é o valor da hospedagem?',
@@ -87,7 +87,7 @@ const FAQS = [
   },
   {
     question: 'Como são as atividades recreativas e terapêuticas?',
-    answer: 'Oferecemos programação diária variada incluindo musicoterapia, artes e artesanato, leitura, jogos de memória, exercícios físicos supervisionados, atividades sociais, confraternizações e passeios nas áreas verdes. Todas as atividades são supervisionadas por terapeutas ocupacionais e adaptadas às capacidades de cada residente.',
+    answer: 'Oferecemos programação diária variada incluindo musicoterapia, artes e artesanato, leitura, jogos de memória, exercícios físicos supervisionados, atividades sociais, confraternizações e passeios nas áreas verdes. A equipe acompanha as atividades, com terapeuta ocupacional de 1 a 3 vezes por semana e musicoterapeuta 1 vez por semana, e adapta tudo às capacidades de cada residente.',
   },
 ]
 

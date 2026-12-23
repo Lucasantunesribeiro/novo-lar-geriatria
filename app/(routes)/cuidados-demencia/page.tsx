@@ -18,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: seo?.description || 'Residencial geriátrico especializado no cuidado de idosos com demência em Porto Alegre. Equipe treinada para demência vascular, senil, Lewy body e outras formas. Ambiente seguro 24h.',
     openGraph: {
       title: seo?.title || 'Cuidados para Demência em Idosos | Novo Lar Geriatria Porto Alegre',
-      description: seo?.description || 'Cuidados especializados para idosos com demência em Porto Alegre. Equipe multidisciplinar 24h, ambiente seguro, rotina estruturada e suporte à família.',
+      description: seo?.description || 'Cuidados especializados para idosos com demência em Porto Alegre. Equipe técnica 24h por dia, ambiente seguro, rotina estruturada e suporte à família.',
       url: `${BASE_URL}/cuidados-demencia`,
       type: 'website',
       ...(seo?.ogImage?.url && { images: [{ url: seo.ogImage.url }] }),
@@ -55,10 +55,10 @@ const CUIDADOS = [
   'Rotina diária estruturada e previsível para reduzir desorientação e agitação',
   'Estimulação cognitiva com atividades adaptadas ao grau de comprometimento',
   'Musicoterapia e reminiscência para resgate afetivo e bem-estar emocional',
-  'Monitoramento neurológico e ajuste de medicamentos com médico geriatra presente',
-  'Fisioterapia e terapia ocupacional para preservar mobilidade e autonomia funcional',
+  'Equipe técnica 24h por dia, com monitoramento neurológico e ajuste de medicamentos por médico geriatra',
+  'Terapia ocupacional e, conforme a necessidade do residente, fisioterapia para preservar mobilidade e autonomia funcional',
   'Nutrição adaptada com texturas modificadas quando necessário',
-  'Suporte psicológico ao residente e orientações regulares à família',
+  'Suporte psicológico conforme a necessidade do residente e orientações regulares à família',
 ]
 
 export default async function CuidadosDemenciaPage() {
@@ -209,9 +209,9 @@ export default async function CuidadosDemenciaPage() {
                   Na Novo Lar, não cuidamos apenas do residente — cuidamos também de quem o ama.
                 </p>
                 <p className="text-base leading-relaxed text-gray-700">
-                  Oferecemos comunicação transparente, visitas diárias liberadas, orientações
-                  regulares sobre a evolução da doença e canais diretos de contato com nossa equipe
-                  para qualquer necessidade.
+                  Oferecemos comunicação transparente, orientações regulares sobre a evolução da
+                  doença e canais diretos de contato com nossa equipe para qualquer necessidade.
+                  Visitas todos os dias, das 9h às 18h.
                 </p>
               </div>
               <div>
@@ -220,7 +220,7 @@ export default async function CuidadosDemenciaPage() {
                   {[
                     { label: 'Terapia Ocupacional', href: '/servicos/terapia-ocupacional' },
                     { label: 'Musicoterapia e Socialização', href: '/servicos/musicoterapia-socializacao' },
-                    { label: 'Médico e Enfermagem 24h', href: '/servicos/enfermagem-medico-24h' },
+                    { label: 'Equipe técnica 24h por dia', href: '/servicos/enfermagem-medico-24h' },
                     { label: 'Hospedagem Assistida 24h', href: '/servicos/hospedagem-assistida-24h' },
                     { label: 'Cuidados para Alzheimer', href: '/cuidados-alzheimer' },
                     { label: 'Ver todos os serviços', href: '/servicos' },

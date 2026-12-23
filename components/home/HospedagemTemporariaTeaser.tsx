@@ -8,11 +8,11 @@ import { linkWhatsApp } from '@/lib/site-data'
  * Por que existe: o serviço tinha página própria, mas nenhum caminho até ela
  * a partir da home nem do menu. Quem procurava "período curto" não achava.
  *
- * O texto é o aprovado pela cliente (planilha de revisão, item 5). Prazo
- * mínimo e valores ainda não foram confirmados, por isso não aparecem aqui.
+ * O texto é o aprovado pela cliente (planilha de revisão, item 5). Não
+ * há período mínimo de dias (cliente, 23/12/2026). Valores não aparecem aqui.
  */
 const DESCRICAO =
-  'Recuperação após cirurgia, alta hospitalar ou um período de cuidado enquanto a família se organiza, com enfermagem 24h e reabilitação desde o primeiro dia.'
+  'Recuperação após cirurgia, alta hospitalar ou um período de cuidado enquanto a família se organiza, com enfermagem 24h e reabilitação conforme a necessidade.'
 
 const MENSAGEM_WHATSAPP = 'Olá! Gostaria de saber mais sobre a hospedagem temporária da Novo Lar.'
 

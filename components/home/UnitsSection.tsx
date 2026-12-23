@@ -212,7 +212,7 @@ export default function UnitsSection({
                       color: '#4A4AAC',
                     }}
                   >
-                    {rotuloVisitas || 'Visitas das 8h30 às 18h'}
+                    {rotuloVisitas || 'Visitas todos os dias, das 9h às 18h'}
                   </span>
                 </div>
               </div>

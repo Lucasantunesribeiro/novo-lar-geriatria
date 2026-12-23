@@ -51,7 +51,7 @@ const FAQS = [
   },
   {
     question: 'Posso visitar as unidades antes de decidir pela hospedagem?',
-    answer: 'Sim! Incentivamos visitas presenciais para que familiares conheçam nossa estrutura, equipe e rotina de cuidados. Entre em contato pelo telefone (51) 3376.9462 ou WhatsApp para agendar uma visita guiada. Visitas das 8h30 às 18h.',
+    answer: 'Sim! Incentivamos visitas presenciais para que familiares conheçam nossa estrutura, equipe e rotina de cuidados. Entre em contato pelo telefone (51) 3376.9462 ou WhatsApp para agendar uma visita guiada. Visitas todos os dias, das 9h às 18h.',
   },
   {
     question: 'Qual é a localização das unidades?',
@@ -71,7 +71,7 @@ const FAQS = [
   },
   {
     question: 'Como funciona a comunicação com a família?',
-    answer: 'Mantemos comunicação transparente através de relatórios diários sobre alimentação, medicação e atividades, comunicação imediata em caso de intercorrências, reuniões periódicas com a equipe para discutir evolução, e canais diretos de contato via telefone e WhatsApp. Visitas das 8h30 às 18h.',
+    answer: 'Mantemos comunicação transparente através de relatórios diários sobre alimentação, medicação e atividades, comunicação imediata em caso de intercorrências, reuniões periódicas com a equipe para discutir evolução, e canais diretos de contato via telefone e WhatsApp. Visitas todos os dias, das 9h às 18h.',
   },
   {
     question: 'Qual é o valor da hospedagem?',

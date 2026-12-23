@@ -194,7 +194,7 @@ export default async function ResidencialGeriatricoPage() {
                     'Ambiente de moradia, não hospitalar',
                     'Rotina personalizada e familiar',
                     'Convivência social e atividades diárias',
-                    'Visitas das 8h30 às 18h',
+                    'Visitas todos os dias, das 9h às 18h',
                     'Cuidado contínuo de longa duração',
                     'Foco em qualidade de vida e autonomia',
                   ].map((item, i) => (

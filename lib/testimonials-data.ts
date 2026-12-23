@@ -12,7 +12,7 @@ export type Testimonial = {
 const TODAS_AS_AVALIACOES: Testimonial[] = [
   {
     id: '1',
-    // Fala em visitação sem horário, e as visitas são das 8h30 às 18h.
+    // Fala em visitação sem horário, e as visitas são das 9h às 18h.
     foraDoSite: true,
     author: 'Viviane Leal',
     rating: 5,

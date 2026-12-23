@@ -42,7 +42,7 @@ function getStatLabel(stat?: HeroStat) {
 export default function HeroSection({
   eyebrow = '+30 anos sendo referência em cuidado humanizado',
   title = 'Um lar seguro, humano e acolhedor para quem você mais ama',
-  description = 'Cuidamos de idosos com diferentes graus de dependência, com enfermagem e cuidadores 24 horas, equipe de saúde multiprofissional e uma rotina pensada para cada pessoa. Visitas das 8h30 às 18h.',
+  description = 'Cuidamos de idosos com diferentes graus de dependência, com enfermagem e cuidadores 24 horas, equipe de saúde multiprofissional e uma rotina pensada para cada pessoa. Visitas todos os dias, das 9h às 18h.',
   primaryCta = { label: 'Agendar visita', href: '/contato' },
   stats = DEFAULT_STATS,
   imagemUrl,

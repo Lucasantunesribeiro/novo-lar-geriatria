@@ -31,7 +31,7 @@ const DIFERENCIAIS = [
   'Médico geriatra com plano de cuidados individualizado para cada morador',
   'Equipe multidisciplinar: enfermagem 24h, fisioterapia, nutrição, terapia ocupacional e psicologia',
   'Estrutura adaptada para idosos com mobilidade reduzida, demências e alta dependência',
-  'Visitas das 8h30 às 18h',
+  'Visitas todos os dias, das 9h às 18h',
   'Comunicação direta com a família: atualizações regulares sobre a evolução do familiar',
   'Atividades terapêuticas diárias para estimulação cognitiva e qualidade de vida',
 ]
@@ -43,7 +43,7 @@ const FAQS_NH = [
   },
   {
     q: 'A família consegue visitar com frequência mesmo morando em Novo Hamburgo?',
-    a: 'Sim. O trajeto Novo Hamburgo–Porto Alegre pela BR-116 é conhecido por muitas famílias que já se deslocam regularmente. Incentivamos visitas frequentes. Visitas das 8h30 às 18h.',
+    a: 'Sim. O trajeto Novo Hamburgo–Porto Alegre pela BR-116 é conhecido por muitas famílias que já se deslocam regularmente. Incentivamos visitas frequentes. Visitas todos os dias, das 9h às 18h.',
   },
   {
     q: 'Qual a diferença entre as unidades em Moinhos de Vento e no Passo d\'Areia?',

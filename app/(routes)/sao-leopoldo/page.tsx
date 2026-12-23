@@ -18,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: seo?.description || 'Família em São Leopoldo buscando casa de repouso? A Novo Lar Geriatria fica em Porto Alegre, a 35–45 minutos pela BR-116. 3 unidades com médico geriatra e equipe técnica 24h por dia.',
     openGraph: {
       title: seo?.title || 'Casa de Repouso para Famílias de São Leopoldo | Novo Lar Geriatria — Porto Alegre',
-      description: seo?.description || 'Residencial geriátrico em Porto Alegre para famílias de São Leopoldo. Cuidados especializados 24h e médico geriatra. Visitas das 8h30 às 18h.',
+      description: seo?.description || 'Residencial geriátrico em Porto Alegre para famílias de São Leopoldo. Cuidados especializados 24h e médico geriatra. Visitas todos os dias, das 9h às 18h.',
       url: `${BASE_URL}/sao-leopoldo`,
       type: 'website',
       ...(seo?.ogImage?.url && { images: [{ url: seo.ogImage.url }] }),

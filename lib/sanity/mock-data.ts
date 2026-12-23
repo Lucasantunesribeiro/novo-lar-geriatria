@@ -62,7 +62,7 @@ export const mockUnits = [
     faq: [
       {
         question: 'Quais são os horários de visita?',
-        answer: 'Visitas das 8h30 às 18h.'
+        answer: 'Visitas todos os dias, das 9h às 18h.'
       },
       {
         question: 'Qual é a formação da equipe?',

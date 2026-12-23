@@ -34,7 +34,7 @@ const DIFERENCIAIS = [
   'Estrutura completa: quartos acessíveis e sala de convivência',
   'Nutrição especializada em geriatria com 6 refeições diárias',
   'Atividades terapêuticas, cognitivas e recreativas diárias',
-  'Comunicação transparente com a família. Visitas das 8h30 às 18h',
+  'Comunicação transparente com a família. Visitas todos os dias, das 9h às 18h',
 ]
 
 const UNIT_IMAGES = [

@@ -68,7 +68,7 @@ export const COMPANY_CONTACT = {
   centralPhoneDigits: '5133769462',
   whatsappDigits: '5551920011523',
   email: 'contato@novolargeriatria.com.br',
-  visitation: 'Visitas das 8h30 às 18h',
+  visitation: 'Visitas todos os dias, das 9h às 18h',
   city: 'Porto Alegre - RS',
 }
 

@@ -378,7 +378,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'heading', text: '3. Plano de cuidados individualizado' },
       { type: 'paragraph', text: 'Cada residente deve ter um plano próprio. Desconfie de instituições que oferecem apenas cuidado genérico, sem avaliação inicial e metas individuais.' },
       { type: 'heading', text: '4. Política de visitas' },
-      { type: 'paragraph', text: 'Visitas livres são sinal de transparência. Estabelecimentos que restringem visitas sem justificativa clínica merecem atenção.' },
+      { type: 'paragraph', text: 'Horário de visitas claro é sinal de transparência. Estabelecimentos que restringem visitas sem justificativa clínica merecem atenção.' },
       { type: 'paragraph', text: 'Na Novo Lar Geriatria, oferecemos visita guiada gratuita e avaliação inicial sem compromisso. Você pode conhecer o espaço, a equipe e a rotina antes de qualquer decisão.' },
     ],
   },

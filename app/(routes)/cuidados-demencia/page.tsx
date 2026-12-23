@@ -211,7 +211,7 @@ export default async function CuidadosDemenciaPage() {
                 <p className="text-base leading-relaxed text-gray-700">
                   Oferecemos comunicação transparente, orientações regulares sobre a evolução da
                   doença e canais diretos de contato com nossa equipe para qualquer necessidade.
-                  Visitas das 8h30 às 18h.
+                  Visitas todos os dias, das 9h às 18h.
                 </p>
               </div>
               <div>

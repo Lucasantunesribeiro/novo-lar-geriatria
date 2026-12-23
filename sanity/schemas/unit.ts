@@ -141,7 +141,7 @@ export default defineType({
       type: 'string',
       group: 'contact',
       validation: (Rule) => Rule.required(),
-      initialValue: 'Visitas das 8h30 às 18h',
+      initialValue: 'Visitas todos os dias, das 9h às 18h',
     }),
     defineField({
       name: 'googlePlaceId',

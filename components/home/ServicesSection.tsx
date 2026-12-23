@@ -49,7 +49,7 @@ const SERVICES = [
       'Cardápios balanceados e personalizados elaborados por nutricionistas, respeitando restrições alimentares e preferências individuais.',
     benefits: [
       'Dietas personalizadas e balanceadas',
-      'Acompanhamento nutricional constante',
+      'Acompanhamento nutricional semanal',
       'Respeito às restrições e preferências',
     ],
   },

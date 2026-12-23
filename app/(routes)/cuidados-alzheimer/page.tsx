@@ -183,8 +183,8 @@ export default async function CuidadosAlzheimerPage() {
                 </h2>
                 <p className="mb-4 text-base leading-relaxed text-gray-700">
                   O cuidado com Alzheimer exige colaboração entre diferentes especialidades. Nossa equipe
-                  inclui médico geriatra, enfermeiros técnicos, fisioterapeutas, terapeutas ocupacionais,
-                  nutricionistas e psicólogos — todos presentes de forma integrada.
+                  inclui médico geriatra, enfermeiros, técnicos de enfermagem, fisioterapeutas, terapeutas ocupacionais,
+                  nutricionistas e psicólogos, que atuam de forma integrada.
                 </p>
                 <p className="text-base leading-relaxed text-gray-700">
                   Cada residente com Alzheimer tem um plano de cuidado individualizado, revisado

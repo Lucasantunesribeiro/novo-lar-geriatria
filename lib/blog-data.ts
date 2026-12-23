@@ -448,12 +448,12 @@ export const BLOG_POSTS: BlogPost[] = [
     content: [
       { type: 'paragraph', text: 'O Parkinson é uma doença neurodegenerativa que afeta o movimento, o equilíbrio e, ao longo do tempo, a deglutição e a fala. O cuidado especializado reduz complicações e preserva qualidade de vida.' },
       { type: 'heading', text: 'Fisioterapia: o pilar central' },
-      { type: 'paragraph', text: '<strong>Fisioterapia diária</strong>, com foco em marcha, equilíbrio e treino de força, é fundamental para retardar a progressão da dependência motora no Parkinson.' },
+      { type: 'paragraph', text: '<strong>Fisioterapia</strong>, com foco em marcha, equilíbrio e treino de força, é fundamental para retardar a progressão da dependência motora no Parkinson.' },
       { type: 'heading', text: 'Fonoaudiologia e deglutição' },
       { type: 'paragraph', text: 'A <strong>disfagia</strong> (dificuldade de engolir) é uma complicação frequente no Parkinson avançado. Acompanhamento fonoaudiológico previne pneumonias aspirativas e adapta texturas alimentares.' },
       { type: 'heading', text: 'Ambiente e prevenção de quedas' },
       { type: 'paragraph', text: 'Pisos antiderrapantes, barras de apoio, iluminação adequada e ausência de obstáculos são essenciais. Quedas são a principal complicação que acelera a dependência no Parkinson.' },
-      { type: 'paragraph', text: 'Na Novo Lar Geriatria, o plano de cuidados de cada residente com Parkinson inclui avaliação fisioterapêutica semanal, acompanhamento fonoaudiológico e ambiente totalmente adaptado.' },
+      { type: 'paragraph', text: 'Na Novo Lar Geriatria, o plano de cuidados de cada residente com Parkinson inclui fisioterapia e fonoaudiologia conforme a necessidade e ambiente totalmente adaptado.' },
     ],
   },
   {

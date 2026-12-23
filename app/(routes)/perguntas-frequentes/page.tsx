@@ -59,7 +59,7 @@ const FAQS = [
   },
   {
     question: 'Quais serviços estão inclusos na hospedagem?',
-    answer: 'A hospedagem inclui: acomodação em quarto individual ou compartilhado, seis refeições diárias balanceadas, acompanhamento médico geriatra, enfermagem 24h, administração de medicamentos, fisioterapia, terapia ocupacional, atividades recreativas, lavanderia de roupas pessoais e de cama, higiene pessoal assistida, e monitoramento contínuo da saúde.',
+    answer: 'A hospedagem inclui: acomodação em quarto individual ou compartilhado, seis refeições diárias balanceadas, acompanhamento médico geriatra, enfermagem 24h, administração de medicamentos, terapia ocupacional, fisioterapia conforme a necessidade do residente, atividades recreativas, lavanderia de roupas pessoais e de cama, higiene pessoal assistida, e monitoramento contínuo da saúde.',
   },
   {
     question: 'Como funciona o acompanhamento médico?',
@@ -87,7 +87,7 @@ const FAQS = [
   },
   {
     question: 'Como são as atividades recreativas e terapêuticas?',
-    answer: 'Oferecemos programação diária variada incluindo musicoterapia, artes e artesanato, leitura, jogos de memória, exercícios físicos supervisionados, atividades sociais, confraternizações e passeios nas áreas verdes. Todas as atividades são supervisionadas por terapeutas ocupacionais e adaptadas às capacidades de cada residente.',
+    answer: 'Oferecemos programação diária variada incluindo musicoterapia, artes e artesanato, leitura, jogos de memória, exercícios físicos supervisionados, atividades sociais, confraternizações e passeios nas áreas verdes. A equipe acompanha as atividades, com terapeuta ocupacional de 1 a 3 vezes por semana e musicoterapeuta 1 vez por semana, e adapta tudo às capacidades de cada residente.',
   },
 ]
 

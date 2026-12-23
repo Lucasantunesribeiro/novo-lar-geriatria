@@ -3,7 +3,7 @@ import { Check } from 'lucide-react'
 export default function EnfermagemSection() {
   const benefits = [
     'Equipe de enfermagem qualificada em regime de plantão',
-    'Médico disponível para urgências e consultas',
+    'Médico geriatra com acompanhamento semanal',
     'Administração controlada de medicamentos',
     'Aferição regular de sinais vitais',
     'Protocolo de prevenção de quedas e úlceras',

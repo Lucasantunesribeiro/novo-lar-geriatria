@@ -30,7 +30,7 @@ export async function generateMetadata(): Promise<Metadata> {
 const DIFERENCIAIS = [
   'Médico geriatra com avaliações periódicas e acompanhamento clínico individualizado',
   'Enfermagem 24h em plantão contínuo para monitoramento e cuidados de rotina',
-  'Fisioterapia, nutrição, terapia ocupacional e psicologia na própria unidade',
+  'Nutrição e terapia ocupacional toda semana; fisioterapia e psicologia conforme a necessidade',
   'Equipe treinada para demências, Alzheimer, Parkinson e alta dependência funcional',
   'Visitas todos os dias, das 9h às 18h',
   'Comunicação transparente e regular com os responsáveis legais',

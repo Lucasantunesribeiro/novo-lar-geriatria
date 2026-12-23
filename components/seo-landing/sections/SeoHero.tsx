@@ -46,7 +46,7 @@ const BENEFICIOS_PADRAO = [
   'Equipe técnica 24h por dia e equipe multidisciplinar completa: médico geriatra, enfermeiros, fisioterapeutas, nutricionistas, psicólogos e terapeutas ocupacionais',
   'Ambientes totalmente acessíveis com pisos antiderrapantes, corrimãos e salas de convivência climatizadas',
   'Quartos individuais ou compartilhados com camas hospitalares, climatização, banheiros adaptados e sistema de chamada de emergência',
-  'Programação diária supervisionada: atividades terapêuticas, recreativas, culturais, fisioterapia em grupo e celebrações especiais',
+  'Programação diária supervisionada: atividades terapêuticas, recreativas, culturais e celebrações especiais',
 ]
 
 const FOTO_DE_FUNDO_PADRAO = '/herosection.png'

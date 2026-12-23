@@ -38,7 +38,7 @@ const PERFIS_ATENDIDOS = [
   },
   {
     perfil: 'Idosos em recuperação pós-hospitalar',
-    desc: 'Período de convalescença após cirurgias ou internações, com fisioterapia intensiva, reabilitação e acompanhamento médico.',
+    desc: 'Período de convalescença após cirurgias ou internações, com fisioterapia conforme a necessidade, reabilitação e acompanhamento médico.',
   },
   {
     perfil: 'Idosos com dependência parcial',
@@ -47,12 +47,12 @@ const PERFIS_ATENDIDOS = [
 ]
 
 const EQUIPE = [
-  { cargo: 'Médico Geriatra', desc: 'Avaliações periódicas, ajuste de prescrições e acompanhamento clínico contínuo.' },
+  { cargo: 'Médico Geriatra', desc: 'Acompanhamento semanal, com avaliações, ajuste de prescrições e evolução clínica de cada residente.' },
   { cargo: 'Enfermagem 24h', desc: 'Técnicos de enfermagem em plantão contínuo para monitoramento e cuidados de rotina.' },
-  { cargo: 'Fisioterapeuta', desc: 'Sessões individuais e em grupo para reabilitação, prevenção de quedas e mobilidade.' },
+  { cargo: 'Fisioterapeuta', desc: 'Atendimento conforme a necessidade do residente, para reabilitação, prevenção de quedas e mobilidade.' },
   { cargo: 'Nutricionista', desc: 'Plano alimentar individualizado com 6 refeições diárias adaptadas às condições clínicas.' },
   { cargo: 'Terapeuta Ocupacional', desc: 'Estimulação cognitiva, preservação da autonomia funcional e adaptações ao ambiente.' },
-  { cargo: 'Psicólogo', desc: 'Suporte emocional ao residente e orientação às famílias durante todas as fases.' },
+  { cargo: 'Psicólogo', desc: 'Suporte emocional ao residente e orientação às famílias, conforme a necessidade.' },
 ]
 
 export default async function ResidencialGeriatricoPage() {

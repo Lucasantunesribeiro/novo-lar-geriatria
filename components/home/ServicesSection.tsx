@@ -56,9 +56,9 @@ const SERVICES = [
   {
     title: 'Acompanhamento Médico',
     description:
-      'Consultas regulares com médicos geriatras e especialistas, garantindo acompanhamento integral da saúde de cada residente.',
+      'Acompanhamento semanal com médico geriatra, integrado aos especialistas da família, para o cuidado integral da saúde de cada residente.',
     benefits: [
-      'Consultas médicas regulares',
+      'Acompanhamento semanal do geriatra',
       'Acompanhamento de condições crônicas',
       'Integração com especialistas quando necessário',
     ],

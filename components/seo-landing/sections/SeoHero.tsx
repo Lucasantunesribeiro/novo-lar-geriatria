@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { Phone, MessageCircle } from 'lucide-react'
-import { linkWhatsApp, telefoneDaPagina } from '@/lib/site-data'
+import { COMPANY_CONTACT, linkWhatsApp } from '@/lib/site-data'
 import { rotuloTelefone } from '@/lib/rotulo-telefone'
 
 interface TrustBadge {
@@ -51,7 +51,7 @@ const BENEFICIOS_PADRAO = [
 
 const FOTO_DE_FUNDO_PADRAO = '/herosection.png'
 
-function CtaButton({ cta, primary, caminho }: { cta: LandingCta; primary: boolean; caminho?: string }) {
+function CtaButton({ cta, primary }: { cta: LandingCta; primary: boolean }) {
   const primaryCls =
     'inline-flex items-center justify-center gap-2 rounded-xl bg-[#2C3E6B] px-8 py-4 text-base font-bold text-white transition-all hover:-translate-y-1 hover:shadow-[0_8px_20px_-6px_rgba(44,62,107,0.5)] hover:bg-[#1f2b4b] w-full sm:w-auto h-[54px]'
   const secondaryCls =
@@ -75,12 +75,11 @@ function CtaButton({ cta, primary, caminho }: { cta: LandingCta; primary: boolea
   }
 
   if (cta.type === 'phone') {
-    const telefone = telefoneDaPagina(caminho)
     return (
-      <a href={`tel:${telefone.digitos}`} className={cls}>
+      <a href={`tel:${COMPANY_CONTACT.centralPhoneDigits}`} className={cls}>
         <Phone className="h-4 w-4" />
         {/* "Ligar agora" vira o numero, a pedido do cliente. */}
-        {rotuloTelefone(cta.label, telefone.texto)}
+        {rotuloTelefone(cta.label)}
       </a>
     )
   }
@@ -92,7 +91,7 @@ function CtaButton({ cta, primary, caminho }: { cta: LandingCta; primary: boolea
   )
 }
 
-export function SeoHero({ data, caminho }: { data: SeoHeroData; caminho?: string }) {
+export function SeoHero({ data }: { data: SeoHeroData }) {
   const { eyebrow, heading, description, trustBadges, primaryCta, secondaryCta, breadcrumbs } = data
 
   // Tudo abaixo era fixo no codigo, igual nas ~70 paginas. Agora vem do
@@ -177,8 +176,8 @@ export function SeoHero({ data, caminho }: { data: SeoHeroData; caminho?: string
           {/* CTAs */}
           {(primaryCta || secondaryCta) && (
             <div className="flex flex-col sm:flex-row gap-4 w-full mt-6">
-              {primaryCta && <CtaButton cta={primaryCta} primary={true} caminho={caminho} />}
-              {secondaryCta && <CtaButton cta={secondaryCta} primary={false} caminho={caminho} />}
+              {primaryCta && <CtaButton cta={primaryCta} primary={true} />}
+              {secondaryCta && <CtaButton cta={secondaryCta} primary={false} />}
             </div>
           )}
 

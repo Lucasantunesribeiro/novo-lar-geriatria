@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { MessageCircle, Phone } from 'lucide-react'
-import { linkWhatsApp, telefoneDaPagina } from '@/lib/site-data'
+import { COMPANY_CONTACT, linkWhatsApp } from '@/lib/site-data'
 import { rotuloTelefone } from '@/lib/rotulo-telefone'
 
 interface CtaButton {
@@ -22,8 +22,7 @@ interface CtaSectionData {
   ctas?: CtaButton[]
 }
 
-export function CtaSectionRenderer({ data, caminho }: { data: CtaSectionData; caminho?: string }) {
-  const telefone = telefoneDaPagina(caminho)
+export function CtaSectionRenderer({ data }: { data: CtaSectionData }) {
   const isGradient = !data.style || data.style === 'gradient'
   const isDark = data.style === 'dark'
 
@@ -65,10 +64,10 @@ export function CtaSectionRenderer({ data, caminho }: { data: CtaSectionData; ca
 
     if (isPhone) {
       return (
-        <a key={cta._key || i} href={`tel:${telefone.digitos}`} className={cls}>
+        <a key={cta._key || i} href={`tel:${COMPANY_CONTACT.centralPhoneDigits}`} className={cls}>
           <Phone className="h-4 w-4" />
           {/* "Ligar agora" vira o numero, a pedido do cliente. */}
-          {rotuloTelefone(cta.label, telefone.texto)}
+          {rotuloTelefone(cta.label)}
         </a>
       )
     }

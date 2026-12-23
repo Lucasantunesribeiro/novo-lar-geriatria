@@ -2,7 +2,7 @@ import { Check } from 'lucide-react'
 
 export default function HospedagemSection() {
   const benefits = [
-    'Suítes individuais ou compartilhadas com banheiro adaptado',
+    'Quartos privativos ou semiprivativos, com ou sem banheiro',
     'Equipe de enfermagem e cuidadores 24 horas',
     'Acompanhamento de médico geriatra',
     'Monitoramento contínuo de saúde e bem-estar',

@@ -45,7 +45,7 @@ const BENEFICIOS_PADRAO = [
   'Planos permanentes ou temporários totalmente personalizados conforme perfil clínico e necessidades de cada família',
   'Equipe técnica 24h por dia e equipe multidisciplinar completa: médico geriatra, enfermeiros, fisioterapeutas, nutricionistas, psicólogos e terapeutas ocupacionais',
   'Ambientes totalmente acessíveis com pisos antiderrapantes, corrimãos e salas de convivência climatizadas',
-  'Quartos individuais ou compartilhados com camas hospitalares, climatização, banheiros adaptados e sistema de chamada de emergência',
+  'Quartos privativos e semiprivativos, com ou sem banheiro no quarto, camas hospitalares, climatização, banheiros adaptados e sistema de chamada de emergência',
   'Programação diária supervisionada: atividades terapêuticas, recreativas, culturais e celebrações especiais',
 ]
 

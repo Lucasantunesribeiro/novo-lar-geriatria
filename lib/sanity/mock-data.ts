@@ -50,7 +50,7 @@ export const mockUnits = [
     detailedDescription: 'Nossa unidade em Moinhos de Vento combina localização privilegiada com infraestrutura completa para cuidados geriátricos. Com equipe técnica 24h por dia, equipe multidisciplinar e ambiente projetado para o conforto e bem-estar dos nossos hóspedes.',
     features: [
       'Equipe técnica 24h por dia',
-      'Quartos individuais e compartilhados',
+      'Quartos privativos e semiprivativos',
       'Área de convivência ampla',
       'Áreas de convivência amplas',
       'Alimentação balanceada',
@@ -124,7 +124,7 @@ export const mockUnits = [
     faq: [
       {
         question: 'A unidade aceita convênios?',
-        answer: 'Trabalhamos com planos particulares. Entre em contato para mais informações sobre valores e formas de pagamento.'
+        answer: 'O atendimento é somente particular, sem convênio de saúde. Entre em contato para mais informações sobre valores e formas de pagamento.'
       },
       {
         question: 'Como é a alimentação?',
@@ -173,7 +173,7 @@ export const mockUnits = [
     description: "Ampla unidade no Passo d'Areia, com espaços arejados e estrutura completa para cuidados geriátricos especializados.",
     detailedDescription: "Nossa maior unidade, localizada no tradicional bairro Passo d'Areia, oferece amplos espaços de convivência e toda a infraestrutura necessária para proporcionar qualidade de vida e bem-estar aos nossos hóspedes.",
     features: [
-      'Maior capacidade de atendimento',
+      'Quartos privativos e semiprivativos',
       'Amplos espaços de convivência',
       'Áreas de convivência amplas',
       'Equipe multidisciplinar completa',

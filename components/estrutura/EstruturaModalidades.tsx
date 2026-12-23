@@ -42,7 +42,7 @@ const MODALIDADES_PADRAO = [
       'Assistência especializada para alta hospitalar, reabilitação de traumas e recuperação funcional. A equipe multidisciplinar acompanha cada etapa para acelerar a retomada das atividades com segurança.',
     itens: [
       'Monitoramento clínico, administração de medicamentos e curativos',
-      'Apoio de fisioterapia, terapia ocupacional e musicoterapia conforme indicação',
+      'Apoio de fisioterapia, terapia ocupacional e musicoterapia conforme a necessidade do residente',
       'Adequação de cardápio e rotina conforme orientações médicas',
     ],
   },

@@ -8,7 +8,7 @@ const BENEFITS = [
   },
   {
     title: 'Equipe técnica 24h por dia',
-    description: 'Enfermagem e cuidadores, com médicos e terapeutas em escala',
+    description: 'Enfermagem e cuidadores, com acompanhamento semanal de médico geriatra e terapeutas',
     icon: Users,
   },
   {

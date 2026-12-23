@@ -36,7 +36,7 @@ export default function WhyChooseUs({
     },
     { 
       title: 'Equipe técnica 24h por dia', 
-      description: 'Enfermagem e cuidadores, com médicos e terapeutas em escala', 
+      description: 'Enfermagem e cuidadores, com acompanhamento semanal de médico geriatra e terapeutas', 
       icon: '/icons/hero-page/horario.png',
       width: 70,
       height: 59

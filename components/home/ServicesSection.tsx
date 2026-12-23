@@ -26,7 +26,7 @@ const SERVICES = [
   {
     title: 'Fisioterapia e Reabilitação',
     description:
-      'Sessões de fisioterapia personalizadas focadas em manter e recuperar a mobilidade, equilíbrio e independência funcional dos residentes.',
+      'Sessões de fisioterapia conforme a necessidade do residente, focadas em manter e recuperar a mobilidade, equilíbrio e independência funcional.',
     benefits: [
       'Manutenção da mobilidade e independência',
       'Prevenção de quedas e lesões',

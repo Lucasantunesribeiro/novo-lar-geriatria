@@ -163,7 +163,7 @@ export default async function IlpiPortoAlegreePage() {
               {[
                 { value: '1994', label: 'Ano de fundação', desc: 'Mais de 30 anos de operação regular em Porto Alegre' },
                 { value: '3', label: 'Unidades registradas', desc: 'Em Moinhos de Vento e Passo d\'Areia' },
-                { value: '24h', label: 'por dia, com equipe técnica', desc: 'Enfermagem e equipe de apoio, com acompanhamento de médico geriatra' },
+                { value: '24h', label: 'por dia, com equipe técnica', desc: 'Enfermagem e equipe de apoio, com acompanhamento semanal de médico geriatra' },
               ].map((item) => (
                 <div key={item.label} className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
                   <p className="text-3xl font-bold text-[#2C3E6B]">{item.value}</p>

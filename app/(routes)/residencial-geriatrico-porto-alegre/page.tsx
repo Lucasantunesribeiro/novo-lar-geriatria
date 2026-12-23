@@ -15,7 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const seo = page?.seo
   return {
     title: seo?.title || 'Residencial Geriátrico em Porto Alegre | Novo Lar Geriatria',
-    description: seo?.description || 'Residencial geriátrico em Porto Alegre com equipe clínica completa: médico geriatra, enfermagem 24h, fisioterapia, nutrição e terapia ocupacional.',
+    description: seo?.description || 'Residencial geriátrico em Porto Alegre com equipe clínica completa: médico geriatra, enfermagem 24h, nutrição, terapia ocupacional e fisioterapia conforme a necessidade.',
     openGraph: {
       title: seo?.title || 'Residencial Geriátrico em Porto Alegre | Novo Lar Geriatria',
       description: seo?.description || 'Atendimento clínico especializado em residencial geriátrico de Porto Alegre. Médico geriatra, equipe técnica 24h por dia e protocolos individualizados.',
@@ -70,7 +70,7 @@ export default async function ResidencialGeriatricoPage() {
       />
       <ServiceSchema
         name="Residencial Geriátrico em Porto Alegre"
-        description="Atendimento clínico especializado em residencial geriátrico em Porto Alegre com médico geriatra, enfermagem 24h, fisioterapia, nutrição e terapia ocupacional."
+        description="Atendimento clínico especializado em residencial geriátrico em Porto Alegre com médico geriatra, enfermagem 24h, nutrição, terapia ocupacional e fisioterapia conforme a necessidade do residente."
         url={`${BASE_URL}/residencial-geriatrico-porto-alegre`}
         areaServed="Porto Alegre"
       />

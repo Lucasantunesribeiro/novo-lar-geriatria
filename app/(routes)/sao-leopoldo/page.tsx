@@ -38,7 +38,7 @@ const PERFIS = [
   },
   {
     perfil: 'Idosos em recuperação pós-hospitalar',
-    desc: 'Após cirurgias ou internações, a Novo Lar oferece fisioterapia, reabilitação e acompanhamento médico para uma recuperação segura.',
+    desc: 'Após cirurgias ou internações, a Novo Lar oferece reabilitação e acompanhamento médico para uma recuperação segura, com fisioterapia conforme a necessidade do residente.',
   },
   {
     perfil: 'Idosos com dependência parcial',

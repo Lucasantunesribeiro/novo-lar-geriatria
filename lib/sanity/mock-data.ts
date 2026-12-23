@@ -54,7 +54,7 @@ export const mockUnits = [
       'Área de convivência ampla',
       'Áreas de convivência amplas',
       'Alimentação balanceada',
-      'Fisioterapia e terapia ocupacional',
+      'Terapia ocupacional toda semana e fisioterapia conforme a necessidade do residente',
       'Atividades recreativas diárias',
       'Enfermagem especializada'
     ],
@@ -66,7 +66,7 @@ export const mockUnits = [
       },
       {
         question: 'Qual é a formação da equipe?',
-        answer: 'Nossa equipe é composta por médicos geriatras, enfermeiros, técnicos de enfermagem, fisioterapeutas, terapeutas ocupacionais, nutricionistas e cuidadores especializados.'
+        answer: 'Nossa equipe é composta por médicos geriatras, enfermeiros, técnicos de enfermagem, terapeutas ocupacionais, nutricionistas e cuidadores especializados, além de fisioterapeutas conforme a necessidade do residente.'
       }
     ],
     seoTitle: 'Casa de Repouso Moinhos de Vento - Luciana de Abreu | Novo Lar Geriatria',
@@ -116,7 +116,7 @@ export const mockUnits = [
       'Quartos confortáveis',
       'Área de lazer',
       'Alimentação personalizada',
-      'Fisioterapia',
+      'Fisioterapia conforme a necessidade do residente',
       'Atividades terapêuticas',
       'Acompanhamento médico e equipe técnica 24h por dia'
     ],
@@ -213,7 +213,7 @@ export const mockServices = [
     _id: 'mock-service-2',
     title: 'Fisioterapia e Reabilitação',
     slug: { current: 'fisioterapia' },
-    description: 'Sessões de fisioterapia personalizadas para manutenção da mobilidade e qualidade de vida.',
+    description: 'Sessões de fisioterapia conforme a necessidade do residente, para manter a mobilidade e a qualidade de vida.',
     icon: 'activity',
     featured: true,
     category: 'bem-estar',

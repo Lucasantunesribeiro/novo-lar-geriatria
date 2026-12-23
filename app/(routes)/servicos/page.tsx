@@ -20,7 +20,7 @@ const fallbackMetadata: Metadata = withCanonicalPath(
   {
     title: 'Serviços | Novo Lar Geriatria',
     description:
-      'Hospedagem assistida 24h, enfermagem e médico geriatra, nutrição individualizada, fisioterapia, terapia ocupacional, musicoterapia e mais. Serviços especializados em cuidados para idosos em Porto Alegre.',
+      'Hospedagem assistida 24h, enfermagem e médico geriatra, nutrição individualizada, terapia ocupacional, musicoterapia e fisioterapia conforme a necessidade, em Porto Alegre.',
     openGraph: {
       title: 'Serviços Especializados | Novo Lar Geriatria',
       description:

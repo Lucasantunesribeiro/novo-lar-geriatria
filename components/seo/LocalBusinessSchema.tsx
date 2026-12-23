@@ -142,7 +142,7 @@ export default function LocalBusinessSchema({
           itemOffered: {
             '@type': 'Service',
             name: 'Fisioterapia',
-            description: 'Fisioterapia especializada para reabilitação e manutenção da mobilidade',
+            description: 'Fisioterapia conforme a necessidade do residente, para reabilitação e manutenção da mobilidade',
           },
         },
         {

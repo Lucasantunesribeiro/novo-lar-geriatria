@@ -43,7 +43,7 @@ export async function generateMetadata(): Promise<Metadata> {
 const FAQS = [
   {
     question: 'Como funciona a hospedagem assistida para idosos na Novo Lar?',
-    answer: 'A hospedagem assistida da Novo Lar oferece cuidado integral com equipe técnica 24h por dia e equipe multidisciplinar com médicos geriatras, enfermeiros, fisioterapeutas, nutricionistas e terapeutas ocupacionais. Oferecemos planos permanentes ou temporários adaptados ao grau de dependência de cada residente, com acompanhamento individualizado e ambiente acolhedor.',
+    answer: 'A hospedagem assistida da Novo Lar oferece cuidado integral com equipe técnica 24h por dia e equipe multidisciplinar com médicos geriatras, enfermeiros, nutricionistas e terapeutas ocupacionais, além de fisioterapeutas conforme a necessidade do residente. Oferecemos planos permanentes ou temporários adaptados ao grau de dependência de cada residente, com acompanhamento individualizado e ambiente acolhedor.',
   },
   {
     question: 'Quais são os diferenciais da Novo Lar Geriatria?',
@@ -59,7 +59,7 @@ const FAQS = [
   },
   {
     question: 'Quais serviços estão inclusos na hospedagem?',
-    answer: 'A hospedagem inclui: acomodação em quarto privativo ou semiprivativo, com ou sem banheiro, seis refeições diárias balanceadas, acompanhamento médico geriatra, enfermagem 24h, administração de medicamentos, terapia ocupacional, fisioterapia conforme a necessidade do residente, atividades recreativas, lavanderia de roupas pessoais e de cama, higiene pessoal assistida, e monitoramento contínuo da saúde.',
+    answer: 'A hospedagem inclui: acomodação em quarto privativo ou semiprivativo, com ou sem banheiro, seis refeições diárias balanceadas, acompanhamento médico geriatra, enfermagem 24h, administração de medicamentos, terapia ocupacional, atividades recreativas, lavanderia de roupas pessoais e de cama, higiene pessoal assistida, e monitoramento contínuo da saúde. Fisioterapia, psicologia e fonoaudiologia são conforme a necessidade do residente.',
   },
   {
     question: 'Como funciona o acompanhamento médico?',

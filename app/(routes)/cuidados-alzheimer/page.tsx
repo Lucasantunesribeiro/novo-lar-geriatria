@@ -35,7 +35,7 @@ const CUIDADOS = [
   'Monitoramento contínuo de sinais vitais e evolução clínica com prontuário eletrônico',
   'Comunicação transparente com a família e orientações sobre como lidar com a doença',
   'Administração rigorosa de medicamentos com sistema de checklist duplo',
-  'Fisioterapia e terapia ocupacional para preservar a autonomia funcional pelo maior tempo possível',
+  'Terapia ocupacional e, conforme a necessidade do residente, fisioterapia para preservar a autonomia funcional pelo maior tempo possível',
 ]
 
 const FASES = [
@@ -183,8 +183,8 @@ export default async function CuidadosAlzheimerPage() {
                 </h2>
                 <p className="mb-4 text-base leading-relaxed text-gray-700">
                   O cuidado com Alzheimer exige colaboração entre diferentes especialidades. Nossa equipe
-                  inclui médico geriatra, enfermeiros, técnicos de enfermagem, fisioterapeutas, terapeutas ocupacionais,
-                  nutricionistas e psicólogos, que atuam de forma integrada.
+                  inclui médico geriatra, enfermeiros, técnicos de enfermagem, terapeutas ocupacionais e nutricionistas,
+                  com fisioterapeutas e psicólogos conforme a necessidade do residente, que atuam de forma integrada.
                 </p>
                 <p className="text-base leading-relaxed text-gray-700">
                   Cada residente com Alzheimer tem um plano de cuidado individualizado, revisado

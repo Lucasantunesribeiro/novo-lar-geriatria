@@ -56,9 +56,9 @@ const CUIDADOS = [
   'Estimulação cognitiva com atividades adaptadas ao grau de comprometimento',
   'Musicoterapia e reminiscência para resgate afetivo e bem-estar emocional',
   'Equipe técnica 24h por dia, com monitoramento neurológico e ajuste de medicamentos por médico geriatra',
-  'Fisioterapia e terapia ocupacional para preservar mobilidade e autonomia funcional',
+  'Terapia ocupacional e, conforme a necessidade do residente, fisioterapia para preservar mobilidade e autonomia funcional',
   'Nutrição adaptada com texturas modificadas quando necessário',
-  'Suporte psicológico ao residente e orientações regulares à família',
+  'Suporte psicológico conforme a necessidade do residente e orientações regulares à família',
 ]
 
 export default async function CuidadosDemenciaPage() {

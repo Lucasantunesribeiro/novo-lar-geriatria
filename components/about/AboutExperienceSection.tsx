@@ -33,7 +33,7 @@ export default function AboutExperienceSection({
 }: AboutExperienceSectionProps = {}) {
   const cardsPadrao = [
     { title: 'Cuidado humanizado', desc: 'Atenção individual e respeito à história de cada residente' },
-    { title: 'Equipe técnica 24h por dia', desc: 'Enfermagem e cuidadores, com médicos e terapeutas em escala' },
+    { title: 'Equipe técnica 24h por dia', desc: 'Enfermagem e cuidadores, com acompanhamento semanal de médico geriatra e terapeutas' },
     { title: 'Estrutura acolhedora e segura', desc: 'Ambientes adaptados, confortáveis e acessíveis' },
     { title: 'Rotina ativa e terapêutica', desc: 'Estímulo físico, cognitivo e emocional' },
     { title: 'Alimentação saudável e balanceada', desc: 'Planos nutricionais individualizados' },

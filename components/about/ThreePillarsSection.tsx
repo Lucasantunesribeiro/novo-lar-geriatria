@@ -39,7 +39,7 @@ export default function ThreePillarsSection({
     },
     {
       title: 'Equipe técnica 24h por dia',
-      description: 'Médicos geriatras, enfermeiros, fisioterapeutas, terapeutas ocupacionais e musicoterapeutas atuam de forma integrada.',
+      description: 'Enfermagem e cuidadores, com médico geriatra, terapeuta ocupacional e musicoterapeuta toda semana e fisioterapeuta conforme a necessidade do residente.',
       image: '/sobre-cuidado/2.png'
     },
     {
